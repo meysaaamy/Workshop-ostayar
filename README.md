@@ -7,4 +7,4 @@
 - `app/`: پوستهٔ آزمایشی Compose، بدون قابلیت عملیاتی یا دسترسی به دادهٔ قدیمی.
 - `parity/` و `docs/`: آزمون‌های APK قدیمی، goldenها و گزارش پیشرفت و محدودیت‌ها.
 
-جزئیات شرایط ساخت و هشدار نصب در [گزارش اسکلت اندروید](docs/android-scaffold-fa.md) آمده است. گزارش آزمون موتور در [financial-parity-fa.md](docs/financial-parity-fa.md) قرار دارد.
+جزئیات شرایط ساخت و هشدار نصب در [گزارش اسکلت اندروید](docs/android-scaffold-fa.md) آمده است. گزارش آزمون موتور در [financial-parity-fa.md](docs/financial-parity-fa.md) در دسترس است.
