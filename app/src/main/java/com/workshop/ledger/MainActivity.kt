@@ -1,36 +1,44 @@
 package com.workshop.ledger
 
 import android.os.Bundle
-import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
-import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Surface
-import androidx.compose.material3.Text
-import androidx.compose.runtime.CompositionLocalProvider
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalLayoutDirection
-import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.unit.LayoutDirection
-import androidx.compose.ui.unit.dp
+import androidx.activity.enableEdgeToEdge
+import androidx.compose.material3.windowsizeclass.ExperimentalMaterial3WindowSizeClassApi
+import androidx.compose.material3.windowsizeclass.calculateWindowSizeClass
+import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
+import androidx.fragment.app.FragmentActivity
+import androidx.lifecycle.viewmodel.compose.viewModel
+import com.workshop.ledger.ui.StayarAppRoot
+import com.workshop.ledger.ui.StayarViewModel
 
-/** Development shell only. No database or user-data operations are opened by this activity. */
-class MainActivity : ComponentActivity() {
+class MainActivity : FragmentActivity() {
+    private var boundViewModel: StayarViewModel? = null
+
+    @OptIn(ExperimentalMaterial3WindowSizeClassApi::class)
     override fun onCreate(savedInstanceState: Bundle?) {
+        installSplashScreen()
         super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
         setContent {
-            CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
-                MaterialTheme {
-                    Surface(modifier = Modifier.fillMaxSize()) {
-                        Column(modifier = Modifier.padding(24.dp)) {
-                            Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineMedium)
-                            Text(stringResource(R.string.dev_notice), modifier = Modifier.padding(top = 16.dp))
-                        }
-                    }
-                }
-            }
+            val windowSizeClass = calculateWindowSizeClass(this)
+            val vm: StayarViewModel = viewModel()
+            boundViewModel = vm
+            StayarAppRoot(
+                widthSizeClass = windowSizeClass.widthSizeClass,
+                vm = vm
+            )
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        boundViewModel?.clearPickerSuppressionOnResume()
+    }
+
+    override fun onStop() {
+        super.onStop()
+        if (!isChangingConfigurations) {
+            boundViewModel?.onAppBackgrounded()
         }
     }
 }

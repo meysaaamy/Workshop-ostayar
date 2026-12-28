@@ -1,7 +1,18 @@
-plugins { id("org.jetbrains.kotlin.jvm") }
-kotlin {
-    jvmToolchain(17)
-    sourceSets.named("test") { kotlin.srcDir("../parity/kotlin") }
+plugins {
+    alias(libs.plugins.kotlin.jvm)
+    alias(libs.plugins.kotlin.serialization)
 }
-dependencies { testImplementation("junit:junit:4.13.2") }
-tasks.test { systemProperty("stayar.root", rootProject.projectDir.absolutePath) }
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+kotlin {
+    jvmToolchain(21)
+}
+
+dependencies {
+    implementation(libs.kotlinx.serialization.json)
+    testImplementation(libs.junit)
+}
