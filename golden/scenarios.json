@@ -1,0 +1,5062 @@
+{
+  "generatedFrom": "src/domain/{math,jalali,engine,models,parity}.ts",
+  "zeroFloatGatePassed": true,
+  "paritySuiteSummary": {
+    "total": 38,
+    "passed": 38,
+    "failed": 0
+  },
+  "roundJsCases": [
+    {
+      "input": "0",
+      "expected": "0"
+    },
+    {
+      "input": "0.5",
+      "expected": "1"
+    },
+    {
+      "input": "-0.5",
+      "expected": "0"
+    },
+    {
+      "input": "1.49",
+      "expected": "1"
+    },
+    {
+      "input": "1.5",
+      "expected": "2"
+    },
+    {
+      "input": "2.5",
+      "expected": "3"
+    },
+    {
+      "input": "-1.5",
+      "expected": "-1"
+    },
+    {
+      "input": "-2.5",
+      "expected": "-2"
+    },
+    {
+      "input": "-2.51",
+      "expected": "-3"
+    },
+    {
+      "input": "125000.5",
+      "expected": "125001"
+    },
+    {
+      "input": "-125000.5",
+      "expected": "-125000"
+    }
+  ],
+  "attFractionCases": [
+    {
+      "kind": "FULL",
+      "halfHours": 0,
+      "overtimeFactor": "1",
+      "valid": true,
+      "num": "1",
+      "den": "1",
+      "decimal4": "1"
+    },
+    {
+      "kind": "HALF",
+      "halfHours": 0,
+      "overtimeFactor": "1",
+      "valid": true,
+      "num": "1",
+      "den": "2",
+      "decimal4": "0.5"
+    },
+    {
+      "kind": "ABSENT",
+      "halfHours": 0,
+      "overtimeFactor": "1",
+      "valid": true,
+      "num": "0",
+      "den": "1",
+      "decimal4": "0"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 1,
+      "overtimeFactor": "1",
+      "valid": true,
+      "num": "1",
+      "den": "16",
+      "decimal4": "0.0625"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 8,
+      "overtimeFactor": "1",
+      "valid": true,
+      "num": "1",
+      "den": "2",
+      "decimal4": "0.5"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 16,
+      "overtimeFactor": "1",
+      "valid": true,
+      "num": "1",
+      "den": "1",
+      "decimal4": "1"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 17,
+      "overtimeFactor": "1",
+      "valid": true,
+      "num": "17",
+      "den": "16",
+      "decimal4": "1.0625"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 20,
+      "overtimeFactor": "1",
+      "valid": true,
+      "num": "5",
+      "den": "4",
+      "decimal4": "1.25"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 48,
+      "overtimeFactor": "1",
+      "valid": true,
+      "num": "3",
+      "den": "1",
+      "decimal4": "3"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 49,
+      "overtimeFactor": "1",
+      "valid": false,
+      "num": null,
+      "den": null,
+      "decimal4": null
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": -1,
+      "overtimeFactor": "1",
+      "valid": false,
+      "num": null,
+      "den": null,
+      "decimal4": null
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 1,
+      "overtimeFactor": "1.25",
+      "valid": true,
+      "num": "1",
+      "den": "16",
+      "decimal4": "0.0625"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 8,
+      "overtimeFactor": "1.25",
+      "valid": true,
+      "num": "1",
+      "den": "2",
+      "decimal4": "0.5"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 16,
+      "overtimeFactor": "1.25",
+      "valid": true,
+      "num": "1",
+      "den": "1",
+      "decimal4": "1"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 17,
+      "overtimeFactor": "1.25",
+      "valid": true,
+      "num": "69",
+      "den": "64",
+      "decimal4": "1.0781"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 20,
+      "overtimeFactor": "1.25",
+      "valid": true,
+      "num": "21",
+      "den": "16",
+      "decimal4": "1.3125"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 48,
+      "overtimeFactor": "1.25",
+      "valid": true,
+      "num": "7",
+      "den": "2",
+      "decimal4": "3.5"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 49,
+      "overtimeFactor": "1.25",
+      "valid": false,
+      "num": null,
+      "den": null,
+      "decimal4": null
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": -1,
+      "overtimeFactor": "1.25",
+      "valid": false,
+      "num": null,
+      "den": null,
+      "decimal4": null
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 1,
+      "overtimeFactor": "1.5",
+      "valid": true,
+      "num": "1",
+      "den": "16",
+      "decimal4": "0.0625"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 8,
+      "overtimeFactor": "1.5",
+      "valid": true,
+      "num": "1",
+      "den": "2",
+      "decimal4": "0.5"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 16,
+      "overtimeFactor": "1.5",
+      "valid": true,
+      "num": "1",
+      "den": "1",
+      "decimal4": "1"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 17,
+      "overtimeFactor": "1.5",
+      "valid": true,
+      "num": "35",
+      "den": "32",
+      "decimal4": "1.0938"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 20,
+      "overtimeFactor": "1.5",
+      "valid": true,
+      "num": "11",
+      "den": "8",
+      "decimal4": "1.375"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 48,
+      "overtimeFactor": "1.5",
+      "valid": true,
+      "num": "4",
+      "den": "1",
+      "decimal4": "4"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 49,
+      "overtimeFactor": "1.5",
+      "valid": false,
+      "num": null,
+      "den": null,
+      "decimal4": null
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": -1,
+      "overtimeFactor": "1.5",
+      "valid": false,
+      "num": null,
+      "den": null,
+      "decimal4": null
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 1,
+      "overtimeFactor": "2",
+      "valid": true,
+      "num": "1",
+      "den": "16",
+      "decimal4": "0.0625"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 8,
+      "overtimeFactor": "2",
+      "valid": true,
+      "num": "1",
+      "den": "2",
+      "decimal4": "0.5"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 16,
+      "overtimeFactor": "2",
+      "valid": true,
+      "num": "1",
+      "den": "1",
+      "decimal4": "1"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 17,
+      "overtimeFactor": "2",
+      "valid": true,
+      "num": "9",
+      "den": "8",
+      "decimal4": "1.125"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 20,
+      "overtimeFactor": "2",
+      "valid": true,
+      "num": "3",
+      "den": "2",
+      "decimal4": "1.5"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 48,
+      "overtimeFactor": "2",
+      "valid": true,
+      "num": "5",
+      "den": "1",
+      "decimal4": "5"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 49,
+      "overtimeFactor": "2",
+      "valid": false,
+      "num": null,
+      "den": null,
+      "decimal4": null
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": -1,
+      "overtimeFactor": "2",
+      "valid": false,
+      "num": null,
+      "den": null,
+      "decimal4": null
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 1,
+      "overtimeFactor": "1.333",
+      "valid": true,
+      "num": "1",
+      "den": "16",
+      "decimal4": "0.0625"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 8,
+      "overtimeFactor": "1.333",
+      "valid": true,
+      "num": "1",
+      "den": "2",
+      "decimal4": "0.5"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 16,
+      "overtimeFactor": "1.333",
+      "valid": true,
+      "num": "1",
+      "den": "1",
+      "decimal4": "1"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 17,
+      "overtimeFactor": "1.333",
+      "valid": true,
+      "num": "17333",
+      "den": "16000",
+      "decimal4": "1.0833"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 20,
+      "overtimeFactor": "1.333",
+      "valid": true,
+      "num": "5333",
+      "den": "4000",
+      "decimal4": "1.3333"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 48,
+      "overtimeFactor": "1.333",
+      "valid": true,
+      "num": "1833",
+      "den": "500",
+      "decimal4": "3.666"
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": 49,
+      "overtimeFactor": "1.333",
+      "valid": false,
+      "num": null,
+      "den": null,
+      "decimal4": null
+    },
+    {
+      "kind": "HOURS",
+      "halfHours": -1,
+      "overtimeFactor": "1.333",
+      "valid": false,
+      "num": null,
+      "den": null,
+      "decimal4": null
+    }
+  ],
+  "dayFractionCases": [
+    {
+      "kind": "ABSENT",
+      "absentPenalty": "0",
+      "num": "0",
+      "den": "1",
+      "decimal4": "0"
+    },
+    {
+      "kind": "ABSENT",
+      "absentPenalty": "0.25",
+      "num": "-1",
+      "den": "4",
+      "decimal4": "-0.25"
+    },
+    {
+      "kind": "ABSENT",
+      "absentPenalty": "0.5",
+      "num": "-1",
+      "den": "2",
+      "decimal4": "-0.5"
+    },
+    {
+      "kind": "ABSENT",
+      "absentPenalty": "1",
+      "num": "-1",
+      "den": "1",
+      "decimal4": "-1"
+    },
+    {
+      "kind": "ABSENT",
+      "absentPenalty": "3",
+      "num": "-3",
+      "den": "1",
+      "decimal4": "-3"
+    }
+  ],
+  "wageRateCases": [
+    {
+      "id": "empty_wages",
+      "wages": [],
+      "dateIso": "2025-04-10",
+      "expected": "0"
+    },
+    {
+      "id": "pre_first_rate",
+      "wages": [
+        {
+          "projectId": "p1",
+          "id": "w2",
+          "userId": "u1",
+          "rate": "1500000",
+          "effectiveDate": "2025-04-15"
+        },
+        {
+          "projectId": "p1",
+          "id": "w1",
+          "userId": "u1",
+          "rate": "1000000",
+          "effectiveDate": "2025-04-05"
+        },
+        {
+          "projectId": "p1",
+          "id": "w3",
+          "userId": "u1",
+          "rate": "1800000",
+          "effectiveDate": "2025-04-20"
+        }
+      ],
+      "dateIso": "2025-04-01",
+      "expected": "1000000"
+    },
+    {
+      "id": "exact_first_boundary",
+      "wages": [
+        {
+          "projectId": "p1",
+          "id": "w2",
+          "userId": "u1",
+          "rate": "1500000",
+          "effectiveDate": "2025-04-15"
+        },
+        {
+          "projectId": "p1",
+          "id": "w1",
+          "userId": "u1",
+          "rate": "1000000",
+          "effectiveDate": "2025-04-05"
+        },
+        {
+          "projectId": "p1",
+          "id": "w3",
+          "userId": "u1",
+          "rate": "1800000",
+          "effectiveDate": "2025-04-20"
+        }
+      ],
+      "dateIso": "2025-04-05",
+      "expected": "1000000"
+    },
+    {
+      "id": "mid_range_before_change",
+      "wages": [
+        {
+          "projectId": "p1",
+          "id": "w2",
+          "userId": "u1",
+          "rate": "1500000",
+          "effectiveDate": "2025-04-15"
+        },
+        {
+          "projectId": "p1",
+          "id": "w1",
+          "userId": "u1",
+          "rate": "1000000",
+          "effectiveDate": "2025-04-05"
+        },
+        {
+          "projectId": "p1",
+          "id": "w3",
+          "userId": "u1",
+          "rate": "1800000",
+          "effectiveDate": "2025-04-20"
+        }
+      ],
+      "dateIso": "2025-04-14",
+      "expected": "1000000"
+    },
+    {
+      "id": "exact_second_boundary",
+      "wages": [
+        {
+          "projectId": "p1",
+          "id": "w2",
+          "userId": "u1",
+          "rate": "1500000",
+          "effectiveDate": "2025-04-15"
+        },
+        {
+          "projectId": "p1",
+          "id": "w1",
+          "userId": "u1",
+          "rate": "1000000",
+          "effectiveDate": "2025-04-05"
+        },
+        {
+          "projectId": "p1",
+          "id": "w3",
+          "userId": "u1",
+          "rate": "1800000",
+          "effectiveDate": "2025-04-20"
+        }
+      ],
+      "dateIso": "2025-04-15",
+      "expected": "1500000"
+    },
+    {
+      "id": "after_last_rate",
+      "wages": [
+        {
+          "projectId": "p1",
+          "id": "w2",
+          "userId": "u1",
+          "rate": "1500000",
+          "effectiveDate": "2025-04-15"
+        },
+        {
+          "projectId": "p1",
+          "id": "w1",
+          "userId": "u1",
+          "rate": "1000000",
+          "effectiveDate": "2025-04-05"
+        },
+        {
+          "projectId": "p1",
+          "id": "w3",
+          "userId": "u1",
+          "rate": "1800000",
+          "effectiveDate": "2025-04-20"
+        }
+      ],
+      "dateIso": "2025-05-01",
+      "expected": "1800000"
+    }
+  ],
+  "allocateSeedCases": [
+    {
+      "id": "seed_alloc_1",
+      "total": "57680400",
+      "weights": [
+        "16",
+        "4.50",
+        "18"
+      ],
+      "allocated": [
+        "23971075",
+        "6741865",
+        "26967460"
+      ]
+    },
+    {
+      "id": "seed_alloc_2",
+      "total": "-35638027",
+      "weights": [
+        "24.75",
+        "20.25",
+        "17.75",
+        "9.25"
+      ],
+      "allocated": [
+        "-12250572",
+        "-10023195",
+        "-8785764",
+        "-4578496"
+      ]
+    },
+    {
+      "id": "seed_alloc_3",
+      "total": "40160964",
+      "weights": [
+        "4",
+        "9.50",
+        "7"
+      ],
+      "allocated": [
+        "7836286",
+        "18611178",
+        "13713500"
+      ]
+    },
+    {
+      "id": "seed_alloc_4",
+      "total": "-72049455",
+      "weights": [
+        "7.75",
+        "6.25",
+        "1.75"
+      ],
+      "allocated": [
+        "-35452906",
+        "-28591054",
+        "-8005495"
+      ]
+    },
+    {
+      "id": "seed_alloc_5",
+      "total": "41447934",
+      "weights": [
+        "8.50",
+        "7",
+        "5.50",
+        "3",
+        "3.50"
+      ],
+      "allocated": [
+        "12811180",
+        "10550383",
+        "8289587",
+        "4521593",
+        "5275191"
+      ]
+    },
+    {
+      "id": "seed_alloc_6",
+      "total": "37052693",
+      "weights": [
+        "15.25",
+        "13.75"
+      ],
+      "allocated": [
+        "19484606",
+        "17568087"
+      ]
+    },
+    {
+      "id": "seed_alloc_7",
+      "total": "-31150226",
+      "weights": [
+        "0.50",
+        "1",
+        "13.50"
+      ],
+      "allocated": [
+        "-1038341",
+        "-2076682",
+        "-28035203"
+      ]
+    },
+    {
+      "id": "seed_alloc_8",
+      "total": "-57842789",
+      "weights": [
+        "22.25",
+        "24.75",
+        "23.25",
+        "24.75"
+      ],
+      "allocated": [
+        "-13547390",
+        "-15069569",
+        "-14156261",
+        "-15069569"
+      ]
+    },
+    {
+      "id": "seed_alloc_9",
+      "total": "83454950",
+      "weights": [
+        "6.50",
+        "8"
+      ],
+      "allocated": [
+        "37410840",
+        "46044110"
+      ]
+    },
+    {
+      "id": "seed_alloc_10",
+      "total": "35209479",
+      "weights": [
+        "12.75",
+        "13.25",
+        "0.75"
+      ],
+      "allocated": [
+        "16782088",
+        "17440209",
+        "987182"
+      ]
+    },
+    {
+      "id": "seed_alloc_11",
+      "total": "-35515766",
+      "weights": [
+        "1.50"
+      ],
+      "allocated": [
+        "-35515766"
+      ]
+    },
+    {
+      "id": "seed_alloc_12",
+      "total": "82507653",
+      "weights": [
+        "13.25",
+        "7.75",
+        "1.25"
+      ],
+      "allocated": [
+        "49133771",
+        "28738621",
+        "4635261"
+      ]
+    },
+    {
+      "id": "seed_alloc_13",
+      "total": "22228508",
+      "weights": [
+        "10",
+        "22.50",
+        "13"
+      ],
+      "allocated": [
+        "4885387",
+        "10992119",
+        "6351002"
+      ]
+    },
+    {
+      "id": "seed_alloc_14",
+      "total": "80788391",
+      "weights": [
+        "21.75",
+        "4.25",
+        "18.75",
+        "5.25"
+      ],
+      "allocated": [
+        "35142950",
+        "6867013",
+        "30295647",
+        "8482781"
+      ]
+    },
+    {
+      "id": "seed_alloc_15",
+      "total": "-16698256",
+      "weights": [
+        "1",
+        "20.50"
+      ],
+      "allocated": [
+        "-776663",
+        "-15921593"
+      ]
+    },
+    {
+      "id": "seed_alloc_16",
+      "total": "74839705",
+      "weights": [
+        "0.25",
+        "11.75",
+        "16.25",
+        "4.75",
+        "15.25"
+      ],
+      "allocated": [
+        "387771",
+        "18225213",
+        "25205082",
+        "7367639",
+        "23654000"
+      ]
+    },
+    {
+      "id": "seed_alloc_17",
+      "total": "53055428",
+      "weights": [
+        "8",
+        "0.50"
+      ],
+      "allocated": [
+        "49934520",
+        "3120908"
+      ]
+    },
+    {
+      "id": "seed_alloc_18",
+      "total": "-45001629",
+      "weights": [
+        "20.25",
+        "15.75",
+        "9.25",
+        "10.75"
+      ],
+      "allocated": [
+        "-16272910",
+        "-12656708",
+        "-7433305",
+        "-8638706"
+      ]
+    },
+    {
+      "id": "seed_alloc_19",
+      "total": "38579198",
+      "weights": [
+        "23.50"
+      ],
+      "allocated": [
+        "38579198"
+      ]
+    },
+    {
+      "id": "seed_alloc_20",
+      "total": "47853421",
+      "weights": [
+        "8.25",
+        "13.75",
+        "12.25",
+        "6.75"
+      ],
+      "allocated": [
+        "9629042",
+        "16048403",
+        "14297669",
+        "7878307"
+      ]
+    },
+    {
+      "id": "seed_alloc_21",
+      "total": "-2104590",
+      "weights": [
+        "9.50",
+        "21",
+        "17.50",
+        "8",
+        "21.50"
+      ],
+      "allocated": [
+        "-257982",
+        "-570276",
+        "-475230",
+        "-217248",
+        "-583854"
+      ]
+    },
+    {
+      "id": "seed_alloc_22",
+      "total": "-24955365",
+      "weights": [
+        "24.25"
+      ],
+      "allocated": [
+        "-24955365"
+      ]
+    },
+    {
+      "id": "seed_alloc_23",
+      "total": "7821144",
+      "weights": [
+        "19",
+        "9.50"
+      ],
+      "allocated": [
+        "5214096",
+        "2607048"
+      ]
+    },
+    {
+      "id": "seed_alloc_24",
+      "total": "-36017537",
+      "weights": [
+        "17.25"
+      ],
+      "allocated": [
+        "-36017537"
+      ]
+    },
+    {
+      "id": "seed_alloc_25",
+      "total": "84222852",
+      "weights": [
+        "10"
+      ],
+      "allocated": [
+        "84222852"
+      ]
+    },
+    {
+      "id": "seed_alloc_26",
+      "total": "-34040859",
+      "weights": [
+        "10.75",
+        "18.25",
+        "16.75"
+      ],
+      "allocated": [
+        "-7998672",
+        "-13579140",
+        "-12463047"
+      ]
+    },
+    {
+      "id": "seed_alloc_27",
+      "total": "47488250",
+      "weights": [
+        "17.50"
+      ],
+      "allocated": [
+        "47488250"
+      ]
+    },
+    {
+      "id": "seed_alloc_28",
+      "total": "4659833",
+      "weights": [
+        "5.25"
+      ],
+      "allocated": [
+        "4659833"
+      ]
+    },
+    {
+      "id": "seed_alloc_29",
+      "total": "9277852",
+      "weights": [
+        "24",
+        "11.50",
+        "14"
+      ],
+      "allocated": [
+        "4498352",
+        "2155461",
+        "2624039"
+      ]
+    },
+    {
+      "id": "seed_alloc_30",
+      "total": "78114855",
+      "weights": [
+        "15.75",
+        "0.25"
+      ],
+      "allocated": [
+        "76894310",
+        "1220545"
+      ]
+    },
+    {
+      "id": "seed_alloc_31",
+      "total": "14815020",
+      "weights": [
+        "20",
+        "2.50",
+        "5",
+        "24.50"
+      ],
+      "allocated": [
+        "5698085",
+        "712260",
+        "1424521",
+        "6980154"
+      ]
+    },
+    {
+      "id": "seed_alloc_32",
+      "total": "38064921",
+      "weights": [
+        "13.25",
+        "24.75",
+        "18.25",
+        "17.75",
+        "23.25"
+      ],
+      "allocated": [
+        "5186223",
+        "9687473",
+        "7143289",
+        "6947582",
+        "9100354"
+      ]
+    },
+    {
+      "id": "seed_alloc_33",
+      "total": "63629764",
+      "weights": [
+        "16"
+      ],
+      "allocated": [
+        "63629764"
+      ]
+    },
+    {
+      "id": "seed_alloc_34",
+      "total": "481627",
+      "weights": [
+        "9.75",
+        "23.25",
+        "13.75"
+      ],
+      "allocated": [
+        "100446",
+        "239526",
+        "141655"
+      ]
+    },
+    {
+      "id": "seed_alloc_35",
+      "total": "29243450",
+      "weights": [
+        "23.50",
+        "17",
+        "1.50",
+        "1"
+      ],
+      "allocated": [
+        "15981886",
+        "11561364",
+        "1020120",
+        "680080"
+      ]
+    },
+    {
+      "id": "seed_alloc_36",
+      "total": "-78626815",
+      "weights": [
+        "12.75",
+        "3.25",
+        "21.75",
+        "4.25"
+      ],
+      "allocated": [
+        "-23868854",
+        "-6084218",
+        "-40717458",
+        "-7956285"
+      ]
+    },
+    {
+      "id": "seed_alloc_37",
+      "total": "67381576",
+      "weights": [
+        "16"
+      ],
+      "allocated": [
+        "67381576"
+      ]
+    },
+    {
+      "id": "seed_alloc_38",
+      "total": "-27116111",
+      "weights": [
+        "20.75",
+        "13.25",
+        "19.75",
+        "17.25"
+      ],
+      "allocated": [
+        "-7924779",
+        "-5060401",
+        "-7542862",
+        "-6588069"
+      ]
+    },
+    {
+      "id": "seed_alloc_39",
+      "total": "-38445016",
+      "weights": [
+        "16",
+        "13.50",
+        "4",
+        "2.50"
+      ],
+      "allocated": [
+        "-17086674",
+        "-14416881",
+        "-4271668",
+        "-2669793"
+      ]
+    },
+    {
+      "id": "seed_alloc_40",
+      "total": "24147381",
+      "weights": [
+        "12.25",
+        "7.75"
+      ],
+      "allocated": [
+        "14790271",
+        "9357110"
+      ]
+    },
+    {
+      "id": "seed_alloc_41",
+      "total": "36445746",
+      "weights": [
+        "19.50",
+        "11",
+        "23.50",
+        "21",
+        "13.50"
+      ],
+      "allocated": [
+        "8030419",
+        "4529980",
+        "9677684",
+        "8648143",
+        "5559520"
+      ]
+    },
+    {
+      "id": "seed_alloc_42",
+      "total": "43385593",
+      "weights": [
+        "16.25",
+        "21.75",
+        "11.25",
+        "9.75",
+        "14.25"
+      ],
+      "allocated": [
+        "9624790",
+        "12882412",
+        "6663316",
+        "5774874",
+        "8440201"
+      ]
+    },
+    {
+      "id": "seed_alloc_43",
+      "total": "-964388",
+      "weights": [
+        "4",
+        "9.50",
+        "13"
+      ],
+      "allocated": [
+        "-145568",
+        "-345724",
+        "-473096"
+      ]
+    },
+    {
+      "id": "seed_alloc_44",
+      "total": "46588559",
+      "weights": [
+        "4.75",
+        "6.25",
+        "22.75",
+        "3.25",
+        "17.75"
+      ],
+      "allocated": [
+        "4041930",
+        "5318329",
+        "19358716",
+        "2765531",
+        "15104053"
+      ]
+    },
+    {
+      "id": "seed_alloc_45",
+      "total": "-88939618",
+      "weights": [
+        "18.50",
+        "1",
+        "15.50",
+        "21"
+      ],
+      "allocated": [
+        "-29381838",
+        "-1588207",
+        "-24617216",
+        "-33352357"
+      ]
+    },
+    {
+      "id": "seed_alloc_46",
+      "total": "-16458439",
+      "weights": [
+        "4.75",
+        "6.25",
+        "19.75",
+        "15.25",
+        "9.75"
+      ],
+      "allocated": [
+        "-1402289",
+        "-1845116",
+        "-5830568",
+        "-4502084",
+        "-2878382"
+      ]
+    },
+    {
+      "id": "seed_alloc_47",
+      "total": "23240122",
+      "weights": [
+        "19.50",
+        "13"
+      ],
+      "allocated": [
+        "13944073",
+        "9296049"
+      ]
+    },
+    {
+      "id": "seed_alloc_48",
+      "total": "10102443",
+      "weights": [
+        "21.75",
+        "20.25"
+      ],
+      "allocated": [
+        "5231622",
+        "4870821"
+      ]
+    },
+    {
+      "id": "seed_alloc_49",
+      "total": "-85130048",
+      "weights": [
+        "7",
+        "14.50",
+        "15",
+        "7.50"
+      ],
+      "allocated": [
+        "-13543417",
+        "-28054220",
+        "-29021607",
+        "-14510804"
+      ]
+    },
+    {
+      "id": "seed_alloc_50",
+      "total": "55019069",
+      "weights": [
+        "9.25"
+      ],
+      "allocated": [
+        "55019069"
+      ]
+    },
+    {
+      "id": "seed_alloc_51",
+      "total": "27114960",
+      "weights": [
+        "1",
+        "5.50",
+        "3"
+      ],
+      "allocated": [
+        "2854206",
+        "15698135",
+        "8562619"
+      ]
+    },
+    {
+      "id": "seed_alloc_52",
+      "total": "100555",
+      "weights": [
+        "13.75",
+        "7.25",
+        "13.75",
+        "6.25"
+      ],
+      "allocated": [
+        "33723",
+        "17781",
+        "33723",
+        "15328"
+      ]
+    },
+    {
+      "id": "seed_alloc_53",
+      "total": "-74866436",
+      "weights": [
+        "1",
+        "4.50"
+      ],
+      "allocated": [
+        "-13612079",
+        "-61254357"
+      ]
+    },
+    {
+      "id": "seed_alloc_54",
+      "total": "40180573",
+      "weights": [
+        "19.25",
+        "14.75"
+      ],
+      "allocated": [
+        "22749295",
+        "17431278"
+      ]
+    },
+    {
+      "id": "seed_alloc_55",
+      "total": "19414522",
+      "weights": [
+        "18.50",
+        "9",
+        "20.50",
+        "15",
+        "21.50"
+      ],
+      "allocated": [
+        "4250517",
+        "2067819",
+        "4710032",
+        "3446365",
+        "4939789"
+      ]
+    },
+    {
+      "id": "seed_alloc_56",
+      "total": "80307873",
+      "weights": [
+        "7.25"
+      ],
+      "allocated": [
+        "80307873"
+      ]
+    },
+    {
+      "id": "seed_alloc_57",
+      "total": "-5980580",
+      "weights": [
+        "8",
+        "3.50",
+        "24"
+      ],
+      "allocated": [
+        "-1347736",
+        "-589635",
+        "-4043209"
+      ]
+    },
+    {
+      "id": "seed_alloc_58",
+      "total": "71980559",
+      "weights": [
+        "18.75",
+        "13.25",
+        "11.75"
+      ],
+      "allocated": [
+        "30848811",
+        "21799826",
+        "19331922"
+      ]
+    },
+    {
+      "id": "seed_alloc_59",
+      "total": "-15465310",
+      "weights": [
+        "20.50",
+        "4",
+        "13.50"
+      ],
+      "allocated": [
+        "-8343128",
+        "-1627927",
+        "-5494255"
+      ]
+    },
+    {
+      "id": "seed_alloc_60",
+      "total": "-84700353",
+      "weights": [
+        "1.25"
+      ],
+      "allocated": [
+        "-84700353"
+      ]
+    },
+    {
+      "id": "seed_alloc_61",
+      "total": "4617540",
+      "weights": [
+        "19",
+        "17.50"
+      ],
+      "allocated": [
+        "2403651",
+        "2213889"
+      ]
+    },
+    {
+      "id": "seed_alloc_62",
+      "total": "89228957",
+      "weights": [
+        "2.25",
+        "15.75",
+        "15.25",
+        "2.75"
+      ],
+      "allocated": [
+        "5576810",
+        "39037669",
+        "37798377",
+        "6816101"
+      ]
+    },
+    {
+      "id": "seed_alloc_63",
+      "total": "33378814",
+      "weights": [
+        "16.50",
+        "13",
+        "3.50"
+      ],
+      "allocated": [
+        "16689407",
+        "13149230",
+        "3540177"
+      ]
+    },
+    {
+      "id": "seed_alloc_64",
+      "total": "-79693153",
+      "weights": [
+        "6.25",
+        "9.75",
+        "7.25",
+        "5.75",
+        "6.25"
+      ],
+      "allocated": [
+        "-14129992",
+        "-22042787",
+        "-16390790",
+        "-12999592",
+        "-14129992"
+      ]
+    },
+    {
+      "id": "seed_alloc_65",
+      "total": "72653292",
+      "weights": [
+        "7",
+        "24.50",
+        "20",
+        "2.50"
+      ],
+      "allocated": [
+        "9418019",
+        "32963068",
+        "26908627",
+        "3363578"
+      ]
+    },
+    {
+      "id": "seed_alloc_66",
+      "total": "-46913497",
+      "weights": [
+        "14.25",
+        "24.75",
+        "10.25"
+      ],
+      "allocated": [
+        "-13573956",
+        "-23575818",
+        "-9763723"
+      ]
+    },
+    {
+      "id": "seed_alloc_67",
+      "total": "49202400",
+      "weights": [
+        "17",
+        "23.50",
+        "11"
+      ],
+      "allocated": [
+        "16241569",
+        "22451581",
+        "10509250"
+      ]
+    },
+    {
+      "id": "seed_alloc_68",
+      "total": "31549339",
+      "weights": [
+        "12.75",
+        "22.25",
+        "6.75",
+        "11.25"
+      ],
+      "allocated": [
+        "7589699",
+        "13244770",
+        "4018076",
+        "6696794"
+      ]
+    },
+    {
+      "id": "seed_alloc_69",
+      "total": "-63187348",
+      "weights": [
+        "19"
+      ],
+      "allocated": [
+        "-63187348"
+      ]
+    },
+    {
+      "id": "seed_alloc_70",
+      "total": "4940395",
+      "weights": [
+        "6.75"
+      ],
+      "allocated": [
+        "4940395"
+      ]
+    },
+    {
+      "id": "seed_alloc_71",
+      "total": "-34831750",
+      "weights": [
+        "5.50"
+      ],
+      "allocated": [
+        "-34831750"
+      ]
+    },
+    {
+      "id": "seed_alloc_72",
+      "total": "37559765",
+      "weights": [
+        "7.25"
+      ],
+      "allocated": [
+        "37559765"
+      ]
+    },
+    {
+      "id": "seed_alloc_73",
+      "total": "78125320",
+      "weights": [
+        "4",
+        "14.50",
+        "8"
+      ],
+      "allocated": [
+        "11792501",
+        "42747817",
+        "23585002"
+      ]
+    },
+    {
+      "id": "seed_alloc_74",
+      "total": "-71370147",
+      "weights": [
+        "9.75"
+      ],
+      "allocated": [
+        "-71370147"
+      ]
+    },
+    {
+      "id": "seed_alloc_75",
+      "total": "34326366",
+      "weights": [
+        "8.50",
+        "11",
+        "21.50"
+      ],
+      "allocated": [
+        "7116442",
+        "9209513",
+        "18000411"
+      ]
+    },
+    {
+      "id": "seed_alloc_76",
+      "total": "-64702145",
+      "weights": [
+        "7.25"
+      ],
+      "allocated": [
+        "-64702145"
+      ]
+    },
+    {
+      "id": "seed_alloc_77",
+      "total": "60848964",
+      "weights": [
+        "12",
+        "3.50",
+        "10",
+        "2.50"
+      ],
+      "allocated": [
+        "26078127",
+        "7606121",
+        "21731773",
+        "5432943"
+      ]
+    },
+    {
+      "id": "seed_alloc_78",
+      "total": "36806673",
+      "weights": [
+        "14.25"
+      ],
+      "allocated": [
+        "36806673"
+      ]
+    },
+    {
+      "id": "seed_alloc_79",
+      "total": "59998164",
+      "weights": [
+        "20"
+      ],
+      "allocated": [
+        "59998164"
+      ]
+    },
+    {
+      "id": "seed_alloc_80",
+      "total": "61087147",
+      "weights": [
+        "16.75",
+        "2.25"
+      ],
+      "allocated": [
+        "53853143",
+        "7234004"
+      ]
+    },
+    {
+      "id": "seed_alloc_81",
+      "total": "35082432",
+      "weights": [
+        "23",
+        "9.50",
+        "6",
+        "18.50"
+      ],
+      "allocated": [
+        "14156069",
+        "5847072",
+        "3692888",
+        "11386403"
+      ]
+    },
+    {
+      "id": "seed_alloc_82",
+      "total": "-39184317",
+      "weights": [
+        "23.25"
+      ],
+      "allocated": [
+        "-39184317"
+      ]
+    },
+    {
+      "id": "seed_alloc_83",
+      "total": "-68097616",
+      "weights": [
+        "4",
+        "24.50",
+        "18"
+      ],
+      "allocated": [
+        "-5857859",
+        "-35879389",
+        "-26360368"
+      ]
+    },
+    {
+      "id": "seed_alloc_84",
+      "total": "80102987",
+      "weights": [
+        "3.75"
+      ],
+      "allocated": [
+        "80102987"
+      ]
+    },
+    {
+      "id": "seed_alloc_85",
+      "total": "14802022",
+      "weights": [
+        "14.50",
+        "12"
+      ],
+      "allocated": [
+        "8099220",
+        "6702802"
+      ]
+    },
+    {
+      "id": "seed_alloc_86",
+      "total": "-35818247",
+      "weights": [
+        "19.75"
+      ],
+      "allocated": [
+        "-35818247"
+      ]
+    },
+    {
+      "id": "seed_alloc_87",
+      "total": "56101810",
+      "weights": [
+        "2.50",
+        "15"
+      ],
+      "allocated": [
+        "8014544",
+        "48087266"
+      ]
+    },
+    {
+      "id": "seed_alloc_88",
+      "total": "19832579",
+      "weights": [
+        "7.75",
+        "14.25"
+      ],
+      "allocated": [
+        "6986477",
+        "12846102"
+      ]
+    },
+    {
+      "id": "seed_alloc_89",
+      "total": "-9786488",
+      "weights": [
+        "7",
+        "7.50",
+        "14",
+        "12.50",
+        "16"
+      ],
+      "allocated": [
+        "-1201849",
+        "-1287696",
+        "-2403699",
+        "-2146160",
+        "-2747084"
+      ]
+    },
+    {
+      "id": "seed_alloc_90",
+      "total": "78437031",
+      "weights": [
+        "0.75",
+        "21.25",
+        "2.75",
+        "10.25"
+      ],
+      "allocated": [
+        "1680793",
+        "47622483",
+        "6162910",
+        "22970845"
+      ]
+    },
+    {
+      "id": "seed_alloc_91",
+      "total": "51174672",
+      "weights": [
+        "9",
+        "7.50",
+        "10",
+        "7.50"
+      ],
+      "allocated": [
+        "13546237",
+        "11288531",
+        "15051374",
+        "11288530"
+      ]
+    },
+    {
+      "id": "seed_alloc_92",
+      "total": "31768909",
+      "weights": [
+        "19.25",
+        "2.75"
+      ],
+      "allocated": [
+        "27797795",
+        "3971114"
+      ]
+    },
+    {
+      "id": "seed_alloc_93",
+      "total": "27278890",
+      "weights": [
+        "14.50",
+        "13"
+      ],
+      "allocated": [
+        "14383415",
+        "12895475"
+      ]
+    },
+    {
+      "id": "seed_alloc_94",
+      "total": "17370587",
+      "weights": [
+        "24.75",
+        "2.25",
+        "5.75"
+      ],
+      "allocated": [
+        "13127390",
+        "1193399",
+        "3049798"
+      ]
+    },
+    {
+      "id": "seed_alloc_95",
+      "total": "-38451002",
+      "weights": [
+        "24.50",
+        "8",
+        "9.50",
+        "1"
+      ],
+      "allocated": [
+        "-21908129",
+        "-7153675",
+        "-8494989",
+        "-894209"
+      ]
+    },
+    {
+      "id": "seed_alloc_96",
+      "total": "65808383",
+      "weights": [
+        "15.75",
+        "0.25",
+        "19.75"
+      ],
+      "allocated": [
+        "28992504",
+        "460199",
+        "36355680"
+      ]
+    },
+    {
+      "id": "seed_alloc_97",
+      "total": "-54331022",
+      "weights": [
+        "17.50",
+        "0",
+        "22.50",
+        "7",
+        "14.50"
+      ],
+      "allocated": [
+        "-15460047",
+        "0",
+        "-19877203",
+        "-6184019",
+        "-12809753"
+      ]
+    },
+    {
+      "id": "seed_alloc_98",
+      "total": "14675173",
+      "weights": [
+        "6.25",
+        "13.75"
+      ],
+      "allocated": [
+        "4585992",
+        "10089181"
+      ]
+    },
+    {
+      "id": "seed_alloc_99",
+      "total": "31989666",
+      "weights": [
+        "9.50"
+      ],
+      "allocated": [
+        "31989666"
+      ]
+    },
+    {
+      "id": "seed_alloc_100",
+      "total": "-7461889",
+      "weights": [
+        "12.25"
+      ],
+      "allocated": [
+        "-7461889"
+      ]
+    }
+  ],
+  "allocateEdgeCases": [
+    {
+      "id": "equal_tie_pos",
+      "total": "100",
+      "weights": [
+        "1",
+        "1",
+        "1"
+      ],
+      "allocated": [
+        "34",
+        "33",
+        "33"
+      ]
+    },
+    {
+      "id": "equal_tie_neg",
+      "total": "-100",
+      "weights": [
+        "1",
+        "1",
+        "1"
+      ],
+      "allocated": [
+        "-34",
+        "-33",
+        "-33"
+      ]
+    },
+    {
+      "id": "zero_weights",
+      "total": "500000",
+      "weights": [
+        "0",
+        "0"
+      ],
+      "allocated": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "id": "max_money_split",
+      "total": "999999999999",
+      "weights": [
+        "1.2",
+        "1",
+        "0.8"
+      ],
+      "allocated": [
+        "400000000000",
+        "333333333333",
+        "266666666666"
+      ]
+    }
+  ],
+  "receiptShareCases": [
+    {
+      "id": "full_open_range",
+      "receipt": {
+        "dateFrom": "2025-04-01",
+        "dateTo": "2025-04-07",
+        "amount": "1000003"
+      },
+      "range": {
+        "from": "",
+        "to": ""
+      },
+      "expected": "1000003"
+    },
+    {
+      "id": "partial_start",
+      "receipt": {
+        "dateFrom": "2025-04-01",
+        "dateTo": "2025-04-07",
+        "amount": "1000003"
+      },
+      "range": {
+        "from": "2025-04-01",
+        "to": "2025-04-02"
+      },
+      "expected": "285715"
+    },
+    {
+      "id": "partial_mid",
+      "receipt": {
+        "dateFrom": "2025-04-01",
+        "dateTo": "2025-04-07",
+        "amount": "1000003"
+      },
+      "range": {
+        "from": "2025-04-03",
+        "to": "2025-04-05"
+      },
+      "expected": "428573"
+    },
+    {
+      "id": "partial_end",
+      "receipt": {
+        "dateFrom": "2025-04-01",
+        "dateTo": "2025-04-07",
+        "amount": "1000003"
+      },
+      "range": {
+        "from": "2025-04-06",
+        "to": "2025-04-07"
+      },
+      "expected": "285715"
+    },
+    {
+      "id": "open_left_only",
+      "receipt": {
+        "dateFrom": "2025-04-01",
+        "dateTo": "2025-04-07",
+        "amount": "1000003"
+      },
+      "range": {
+        "from": "",
+        "to": "2025-04-04"
+      },
+      "expected": "571430"
+    },
+    {
+      "id": "open_right_only",
+      "receipt": {
+        "dateFrom": "2025-04-01",
+        "dateTo": "2025-04-07",
+        "amount": "1000003"
+      },
+      "range": {
+        "from": "2025-04-05",
+        "to": ""
+      },
+      "expected": "428573"
+    },
+    {
+      "id": "out_of_range",
+      "receipt": {
+        "dateFrom": "2025-04-01",
+        "dateTo": "2025-04-07",
+        "amount": "1000003"
+      },
+      "range": {
+        "from": "2025-04-08",
+        "to": "2025-04-10"
+      },
+      "expected": "0"
+    },
+    {
+      "id": "reversed_dates_fallback",
+      "receipt": {
+        "dateFrom": "2025-04-10",
+        "dateTo": "2025-04-05",
+        "amount": "250000"
+      },
+      "range": {
+        "from": "",
+        "to": ""
+      },
+      "expected": "250000"
+    }
+  ],
+  "parseMoneyCases": [
+    {
+      "raw": "",
+      "amount": "0",
+      "clamped": false,
+      "hadDecimals": false,
+      "isEmpty": true,
+      "formattedLatin": "",
+      "formattedFa": "",
+      "words": "صفر تومان"
+    },
+    {
+      "raw": "0",
+      "amount": "0",
+      "clamped": false,
+      "hadDecimals": false,
+      "isEmpty": false,
+      "formattedLatin": "0",
+      "formattedFa": "۰",
+      "words": "صفر تومان"
+    },
+    {
+      "raw": "000450",
+      "amount": "450",
+      "clamped": false,
+      "hadDecimals": false,
+      "isEmpty": false,
+      "formattedLatin": "450",
+      "formattedFa": "۴۵۰",
+      "words": "چهارصد و پنجاه تومان"
+    },
+    {
+      "raw": "۱۲٬۳۴۵٬۶۷۸",
+      "amount": "12345678",
+      "clamped": false,
+      "hadDecimals": false,
+      "isEmpty": false,
+      "formattedLatin": "12,345,678",
+      "formattedFa": "۱۲٬۳۴۵٬۶۷۸",
+      "words": "دوازده میلیون و سیصد و چهل و پنج هزار و ششصد و هفتاد و هشت تومان"
+    },
+    {
+      "raw": "١٢٣٤٥٦",
+      "amount": "123456",
+      "clamped": false,
+      "hadDecimals": false,
+      "isEmpty": false,
+      "formattedLatin": "123,456",
+      "formattedFa": "۱۲۳٬۴۵۶",
+      "words": "صد و بیست و سه هزار و چهارصد و پنجاه و شش تومان"
+    },
+    {
+      "raw": "۱۲٬۳۴۵٬۶۷۸٫۹۹ تومان",
+      "amount": "12345678",
+      "clamped": false,
+      "hadDecimals": true,
+      "isEmpty": false,
+      "formattedLatin": "12,345,678",
+      "formattedFa": "۱۲٬۳۴۵٬۶۷۸",
+      "words": "دوازده میلیون و سیصد و چهل و پنج هزار و ششصد و هفتاد و هشت تومان"
+    },
+    {
+      "raw": "-5000",
+      "amount": "-5000",
+      "clamped": false,
+      "hadDecimals": false,
+      "isEmpty": false,
+      "formattedLatin": "-5,000",
+      "formattedFa": "−۵٬۰۰۰",
+      "words": "منفی پنج هزار تومان"
+    },
+    {
+      "raw": "999999999999",
+      "amount": "999999999999",
+      "clamped": false,
+      "hadDecimals": false,
+      "isEmpty": false,
+      "formattedLatin": "999,999,999,999",
+      "formattedFa": "۹۹۹٬۹۹۹٬۹۹۹٬۹۹۹",
+      "words": "نهصد و نود و نه میلیارد و نهصد و نود و نه میلیون و نهصد و نود و نه هزار و نهصد و نود و نه تومان"
+    },
+    {
+      "raw": "999999999999999",
+      "amount": "999999999999",
+      "clamped": true,
+      "hadDecimals": false,
+      "isEmpty": false,
+      "formattedLatin": "999,999,999,999",
+      "formattedFa": "۹۹۹٬۹۹۹٬۹۹۹٬۹۹۹",
+      "words": "نهصد و نود و نه میلیارد و نهصد و نود و نه میلیون و نهصد و نود و نه هزار و نهصد و نود و نه تومان"
+    }
+  ],
+  "jalCalCases": [
+    {
+      "jy": 1350,
+      "leap": 0,
+      "gy": 1971,
+      "march": 21,
+      "isLeap": true,
+      "esfand30Greg": "1972-03-20",
+      "esfand29Greg": "1972-03-19"
+    },
+    {
+      "jy": 1370,
+      "leap": 0,
+      "gy": 1991,
+      "march": 21,
+      "isLeap": true,
+      "esfand30Greg": "1992-03-20",
+      "esfand29Greg": "1992-03-19"
+    },
+    {
+      "jy": 1375,
+      "leap": 0,
+      "gy": 1996,
+      "march": 20,
+      "isLeap": true,
+      "esfand30Greg": "1997-03-20",
+      "esfand29Greg": "1997-03-19"
+    },
+    {
+      "jy": 1379,
+      "leap": 0,
+      "gy": 2000,
+      "march": 20,
+      "isLeap": true,
+      "esfand30Greg": "2001-03-20",
+      "esfand29Greg": "2001-03-19"
+    },
+    {
+      "jy": 1383,
+      "leap": 0,
+      "gy": 2004,
+      "march": 20,
+      "isLeap": true,
+      "esfand30Greg": "2005-03-20",
+      "esfand29Greg": "2005-03-19"
+    },
+    {
+      "jy": 1387,
+      "leap": 0,
+      "gy": 2008,
+      "march": 20,
+      "isLeap": true,
+      "esfand30Greg": "2009-03-20",
+      "esfand29Greg": "2009-03-19"
+    },
+    {
+      "jy": 1391,
+      "leap": 0,
+      "gy": 2012,
+      "march": 20,
+      "isLeap": true,
+      "esfand30Greg": "2013-03-20",
+      "esfand29Greg": "2013-03-19"
+    },
+    {
+      "jy": 1395,
+      "leap": 0,
+      "gy": 2016,
+      "march": 20,
+      "isLeap": true,
+      "esfand30Greg": "2017-03-20",
+      "esfand29Greg": "2017-03-19"
+    },
+    {
+      "jy": 1399,
+      "leap": 0,
+      "gy": 2020,
+      "march": 20,
+      "isLeap": true,
+      "esfand30Greg": "2021-03-20",
+      "esfand29Greg": "2021-03-19"
+    },
+    {
+      "jy": 1402,
+      "leap": 3,
+      "gy": 2023,
+      "march": 21,
+      "isLeap": false,
+      "esfand30Greg": "",
+      "esfand29Greg": "2024-03-19"
+    },
+    {
+      "jy": 1403,
+      "leap": 0,
+      "gy": 2024,
+      "march": 20,
+      "isLeap": true,
+      "esfand30Greg": "2025-03-20",
+      "esfand29Greg": "2025-03-19"
+    },
+    {
+      "jy": 1404,
+      "leap": 1,
+      "gy": 2025,
+      "march": 21,
+      "isLeap": false,
+      "esfand30Greg": "",
+      "esfand29Greg": "2026-03-20"
+    },
+    {
+      "jy": 1407,
+      "leap": 4,
+      "gy": 2028,
+      "march": 20,
+      "isLeap": false,
+      "esfand30Greg": "",
+      "esfand29Greg": "2029-03-19"
+    },
+    {
+      "jy": 1408,
+      "leap": 0,
+      "gy": 2029,
+      "march": 20,
+      "isLeap": true,
+      "esfand30Greg": "2030-03-20",
+      "esfand29Greg": "2030-03-19"
+    },
+    {
+      "jy": 1420,
+      "leap": 0,
+      "gy": 2041,
+      "march": 20,
+      "isLeap": true,
+      "esfand30Greg": "2042-03-20",
+      "esfand29Greg": "2042-03-19"
+    },
+    {
+      "jy": 1450,
+      "leap": 1,
+      "gy": 2071,
+      "march": 21,
+      "isLeap": false,
+      "esfand30Greg": "",
+      "esfand29Greg": "2072-03-19"
+    }
+  ],
+  "jalDateVectors": [
+    {
+      "input": "1399/12/30",
+      "greg": "2021-03-20",
+      "jalLatin": "1399/12/30"
+    },
+    {
+      "input": "1403/12/30",
+      "greg": "2025-03-20",
+      "jalLatin": "1403/12/30"
+    },
+    {
+      "input": "1404/12/30",
+      "greg": "",
+      "jalLatin": ""
+    },
+    {
+      "input": "۱۴۰۴/۰۱/۰۱",
+      "greg": "2025-03-21",
+      "jalLatin": "1404/01/01"
+    },
+    {
+      "input": "2025-03-21",
+      "greg": "2025-03-21",
+      "jalLatin": "1404/01/01"
+    }
+  ],
+  "diffDaysCases": [
+    {
+      "a": "2025-03-20",
+      "b": "2025-03-21",
+      "diff": 1
+    },
+    {
+      "a": "2024-02-28",
+      "b": "2024-03-01",
+      "diff": 2
+    },
+    {
+      "a": "2025-04-07",
+      "b": "2025-04-01",
+      "diff": -6
+    }
+  ],
+  "computeScenarios": [
+    {
+      "id": "compute_comprehensive_cash",
+      "aggregate": {
+        "project": {
+          "id": "prj_golden_1",
+          "name": "پروژه گلدن جامع",
+          "createdAt": 1795338898464,
+          "isSandbox": false,
+          "rangeFrom": "",
+          "rangeTo": "",
+          "theme": "system",
+          "overtimeFactor": "1.25",
+          "absentPenalty": "0.5",
+          "profitBasis": "cash",
+          "locked": false,
+          "enableAttachments": true
+        },
+        "users": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_reza",
+            "name": "اوستا رضا کریمی",
+            "role": "اوستا کاشی‌کار",
+            "type": "master",
+            "workFactor": "1.2",
+            "active": true,
+            "main": true,
+            "createdAt": 1795338893464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_hassan",
+            "name": "اوستا حسن محمدی",
+            "role": "اوستا بنا",
+            "type": "master",
+            "workFactor": "1",
+            "active": true,
+            "main": false,
+            "createdAt": 1795338894464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_ali",
+            "name": "علی رضایی",
+            "role": "شاگرد اول",
+            "type": "apprentice",
+            "workFactor": "1",
+            "active": true,
+            "main": false,
+            "createdAt": 1795338895464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_mehdi",
+            "name": "مهدی حسینی",
+            "role": "کارگر ساده",
+            "type": "apprentice",
+            "workFactor": "1",
+            "active": true,
+            "main": false,
+            "createdAt": 1795338896464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_inactive_mst",
+            "name": "اوستا غیرفعال",
+            "role": "اوستا",
+            "type": "master",
+            "workFactor": "3",
+            "active": false,
+            "main": false,
+            "createdAt": 100,
+            "deletedAt": null
+          }
+        ],
+        "wages": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "wg_ali_1",
+            "userId": "usr_ali",
+            "rate": "1200000",
+            "effectiveDate": "2025-03-21"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "wg_ali_2",
+            "userId": "usr_ali",
+            "rate": "1350000",
+            "effectiveDate": "2025-03-25"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "wg_mehdi_1",
+            "userId": "usr_mehdi",
+            "rate": "950000",
+            "effectiveDate": "2025-03-21"
+          }
+        ],
+        "attendance": [
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_reza",
+            "kind": "HOURS",
+            "halfHours": 20
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_ali",
+            "kind": "HOURS",
+            "halfHours": 20
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_mehdi",
+            "kind": "HALF",
+            "halfHours": 8
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_hassan",
+            "kind": "HALF",
+            "halfHours": 8
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_mehdi",
+            "kind": "ABSENT",
+            "halfHours": 0
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_reza",
+            "kind": "HOURS",
+            "halfHours": 22
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_ali",
+            "kind": "HALF",
+            "halfHours": 8
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-27",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-27",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          }
+        ],
+        "categories": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_1",
+            "name": "مصالح ساختمانی"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_2",
+            "name": "حمل‌ونقل"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_3",
+            "name": "ابزار و تجهیزات"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_4",
+            "name": "غذا و پذیرایی"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_5",
+            "name": "متفرقه"
+          }
+        ],
+        "expenses": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_1",
+            "date": "2025-03-21",
+            "description": "خرید ۴۰ کیسه چسب کاشی و پودر بندکشی",
+            "categoryId": "cat_1",
+            "payerId": "shared",
+            "amount": "9800000",
+            "active": true,
+            "createdAt": 1795338895064,
+            "updatedAt": 1795338895064,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_2",
+            "date": "2025-03-22",
+            "description": "کرایه وانت حمل مصالح و نخاله",
+            "categoryId": "cat_2",
+            "payerId": "usr_reza",
+            "amount": "2400000",
+            "active": true,
+            "createdAt": 1795338895264,
+            "updatedAt": 1795338895264,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_3",
+            "date": "2025-03-24",
+            "description": "خرید صفحه فرز الماسه و تراز لیزری کمکی",
+            "categoryId": "cat_3",
+            "payerId": "shared",
+            "amount": "3650000",
+            "active": true,
+            "createdAt": 1795338895964,
+            "updatedAt": 1795338895964,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_4",
+            "date": "2025-03-26",
+            "description": "صبحانه و ناهار کارگاه (هفتگی)",
+            "categoryId": "cat_4",
+            "payerId": "usr_hassan",
+            "amount": "1950000",
+            "active": true,
+            "createdAt": 1795338897264,
+            "updatedAt": 1795338897264,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_inactive",
+            "date": "2025-03-26",
+            "description": "هزینه غیرفعال نباید حساب شود",
+            "categoryId": "cat_1",
+            "payerId": "shared",
+            "amount": "7777777",
+            "active": false,
+            "createdAt": 106,
+            "updatedAt": 106,
+            "voidedAt": null
+          }
+        ],
+        "receipts": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "rec_1",
+            "dateFrom": "2025-03-21",
+            "dateTo": "2025-03-24",
+            "amount": "45000000",
+            "description": "قسط اول علی‌الحساب کارفرما (جناب مهندس راد)",
+            "active": true,
+            "createdAt": 1795338894964,
+            "updatedAt": 1795338894964,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "rec_2",
+            "dateFrom": "2025-03-25",
+            "dateTo": "2025-03-27",
+            "amount": "38000000",
+            "description": "واریزی مرحله دوم بابت کاشی‌کاری و زیرسازی",
+            "active": true,
+            "createdAt": 1795338896964,
+            "updatedAt": 1795338896964,
+            "voidedAt": null
+          }
+        ],
+        "payouts": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "pay_1",
+            "date": "2025-03-24",
+            "userId": "usr_ali",
+            "amount": "4500000",
+            "description": "پرداخت علی‌الحساب هفتگی علی",
+            "active": true,
+            "createdAt": 1795338896464,
+            "updatedAt": 1795338896464,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "pay_2",
+            "date": "2025-03-25",
+            "userId": "usr_mehdi",
+            "amount": "3000000",
+            "description": "کارت‌به‌کارت دستمزد مهدی",
+            "active": true,
+            "createdAt": 1795338896664,
+            "updatedAt": 1795338896664,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "pay_err_mst",
+            "date": "2025-03-26",
+            "userId": "usr_reza",
+            "amount": "600000",
+            "description": "پرداختی اشتباه به اوستا",
+            "active": true,
+            "createdAt": 107,
+            "updatedAt": 107,
+            "voidedAt": null
+          }
+        ],
+        "transfers": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "trf_1",
+            "date": "2025-03-23",
+            "fromId": null,
+            "toId": "usr_hassan",
+            "amount": "8000000",
+            "description": "پیش‌برداشت اوستا حسن از صندوق کارگاه",
+            "kind": "advance",
+            "active": true,
+            "createdAt": 1795338896264,
+            "updatedAt": 1795338896264,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "trf_peer_1",
+            "date": "2025-03-25",
+            "fromId": "usr_reza",
+            "toId": "usr_hassan",
+            "amount": "1250000",
+            "description": "انتقال همتابه‌همتا",
+            "kind": "peer",
+            "active": true,
+            "createdAt": 101,
+            "updatedAt": 101,
+            "voidedAt": null
+          }
+        ],
+        "adjustments": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_1",
+            "date": "2025-03-25",
+            "userId": "usr_ali",
+            "kind": "bonus",
+            "amount": "500000",
+            "description": "پاداش دقت و سرعت در بندکشی",
+            "active": true,
+            "createdAt": 1795338896864,
+            "updatedAt": 1795338896864,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_2",
+            "date": "2025-03-23",
+            "userId": "usr_mehdi",
+            "kind": "assistance",
+            "amount": "700000",
+            "description": "مساعده نقدی بین‌هفته‌ای",
+            "active": true,
+            "createdAt": 1795338896364,
+            "updatedAt": 1795338896364,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_m_bonus",
+            "date": "2025-03-26",
+            "userId": "usr_reza",
+            "kind": "bonus",
+            "amount": "900000",
+            "description": "پاداش اوستا",
+            "active": true,
+            "createdAt": 102,
+            "updatedAt": 102,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_m_pen",
+            "date": "2025-03-26",
+            "userId": "usr_hassan",
+            "kind": "penalty",
+            "amount": "400000",
+            "description": "جریمه اوستا",
+            "active": true,
+            "createdAt": 103,
+            "updatedAt": 103,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_m_settle",
+            "date": "2025-03-27",
+            "userId": "usr_hassan",
+            "kind": "settle",
+            "amount": "500000",
+            "description": "تسویه نقدی به صندوق",
+            "active": true,
+            "createdAt": 104,
+            "updatedAt": 104,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_s_pen",
+            "date": "2025-03-26",
+            "userId": "usr_ali",
+            "kind": "penalty",
+            "amount": "150000",
+            "description": "جریمه تاخیر شاگرد",
+            "active": true,
+            "createdAt": 105,
+            "updatedAt": 105,
+            "voidedAt": null
+          }
+        ],
+        "auditLog": [
+          {
+            "id": "aud_init_prj_golden_1",
+            "projectId": "prj_golden_1",
+            "entity": "project",
+            "entityId": "prj_golden_1",
+            "action": "CREATE",
+            "beforeJson": null,
+            "afterJson": "{\"name\":\"پروژه گلدن جامع\"}",
+            "at": 1795338893464
+          }
+        ],
+        "attachments": []
+      },
+      "range": {
+        "from": "",
+        "to": ""
+      },
+      "todayIso": "2025-03-27",
+      "result": {
+        "range": {
+          "from": "",
+          "to": ""
+        },
+        "profitBasis": "cash",
+        "totalReceipts": "83000000",
+        "sharedExpenses": "13450000",
+        "personalExpTotal": "4350000",
+        "totalExpensesAll": "17800000",
+        "totalWages": "12700000",
+        "unpaidWages": "4500000",
+        "totalCashPayouts": "7500000",
+        "staffAssistance": "700000",
+        "masterBonus": "900000",
+        "masterPenalty": "400000",
+        "profit": "60850000",
+        "unallocated": "0",
+        "totalWorkFinal": "14.8375",
+        "todayExpenses": "0",
+        "errors": [
+          "پرداختی به اوستا ثبت شده است (اوستا رضا کریمی) و محاسبه نشد"
+        ],
+        "masters": [
+          {
+            "userId": "usr_inactive_mst",
+            "fullDays": 0,
+            "halfDays": 0,
+            "absentDays": 0,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "0",
+            "workFactor": "3",
+            "workFinal": "0",
+            "percent": "0",
+            "share": "0",
+            "reimburse": "0",
+            "sharedPersonalExp": "0",
+            "given": "0",
+            "taken": "0",
+            "advance": "0",
+            "assistance": "0",
+            "bonus": "0",
+            "penalty": "0",
+            "settle": "0",
+            "finalBalance": "0"
+          },
+          {
+            "userId": "usr_reza",
+            "fullDays": 5,
+            "halfDays": 0,
+            "absentDays": 0,
+            "hourlyCount": 2,
+            "overtimeHours": "5",
+            "days": "7.78125",
+            "workFactor": "1.2",
+            "workFinal": "9.3375",
+            "percent": "62.9318",
+            "share": "38293976",
+            "reimburse": "2400000",
+            "sharedPersonalExp": "2737532",
+            "given": "1250000",
+            "taken": "0",
+            "advance": "0",
+            "assistance": "0",
+            "bonus": "900000",
+            "penalty": "0",
+            "settle": "0",
+            "finalBalance": "40106444"
+          },
+          {
+            "userId": "usr_hassan",
+            "fullDays": 5,
+            "halfDays": 1,
+            "absentDays": 0,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "5.5",
+            "workFactor": "1",
+            "workFinal": "5.5",
+            "percent": "37.0682",
+            "share": "22556024",
+            "reimburse": "1950000",
+            "sharedPersonalExp": "1612468",
+            "given": "0",
+            "taken": "1250000",
+            "advance": "8000000",
+            "assistance": "0",
+            "bonus": "0",
+            "penalty": "400000",
+            "settle": "500000",
+            "finalBalance": "13743556"
+          }
+        ],
+        "staff": [
+          {
+            "userId": "usr_ali",
+            "fullDays": 5,
+            "halfDays": 1,
+            "absentDays": 0,
+            "hourlyCount": 1,
+            "overtimeHours": "2",
+            "days": "6.8125",
+            "baseWage": "8550000",
+            "bonus": "500000",
+            "penalty": "150000",
+            "entitled": "8900000",
+            "paid": "4500000",
+            "assistance": "0",
+            "totalPaid": "4500000",
+            "debt": "4400000"
+          },
+          {
+            "userId": "usr_mehdi",
+            "fullDays": 4,
+            "halfDays": 1,
+            "absentDays": 1,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "4",
+            "baseWage": "3800000",
+            "bonus": "0",
+            "penalty": "0",
+            "entitled": "3800000",
+            "paid": "3000000",
+            "assistance": "700000",
+            "totalPaid": "3700000",
+            "debt": "100000"
+          }
+        ],
+        "negativeMasterIds": []
+      }
+    },
+    {
+      "id": "compute_comprehensive_commitment",
+      "aggregate": {
+        "project": {
+          "id": "prj_golden_1",
+          "name": "پروژه گلدن جامع",
+          "createdAt": 1795338898464,
+          "isSandbox": false,
+          "rangeFrom": "",
+          "rangeTo": "",
+          "theme": "system",
+          "overtimeFactor": "1.25",
+          "absentPenalty": "0.5",
+          "profitBasis": "commitment",
+          "locked": false,
+          "enableAttachments": true
+        },
+        "users": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_reza",
+            "name": "اوستا رضا کریمی",
+            "role": "اوستا کاشی‌کار",
+            "type": "master",
+            "workFactor": "1.2",
+            "active": true,
+            "main": true,
+            "createdAt": 1795338893464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_hassan",
+            "name": "اوستا حسن محمدی",
+            "role": "اوستا بنا",
+            "type": "master",
+            "workFactor": "1",
+            "active": true,
+            "main": false,
+            "createdAt": 1795338894464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_ali",
+            "name": "علی رضایی",
+            "role": "شاگرد اول",
+            "type": "apprentice",
+            "workFactor": "1",
+            "active": true,
+            "main": false,
+            "createdAt": 1795338895464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_mehdi",
+            "name": "مهدی حسینی",
+            "role": "کارگر ساده",
+            "type": "apprentice",
+            "workFactor": "1",
+            "active": true,
+            "main": false,
+            "createdAt": 1795338896464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_inactive_mst",
+            "name": "اوستا غیرفعال",
+            "role": "اوستا",
+            "type": "master",
+            "workFactor": "3",
+            "active": false,
+            "main": false,
+            "createdAt": 100,
+            "deletedAt": null
+          }
+        ],
+        "wages": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "wg_ali_1",
+            "userId": "usr_ali",
+            "rate": "1200000",
+            "effectiveDate": "2025-03-21"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "wg_ali_2",
+            "userId": "usr_ali",
+            "rate": "1350000",
+            "effectiveDate": "2025-03-25"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "wg_mehdi_1",
+            "userId": "usr_mehdi",
+            "rate": "950000",
+            "effectiveDate": "2025-03-21"
+          }
+        ],
+        "attendance": [
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_reza",
+            "kind": "HOURS",
+            "halfHours": 20
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_ali",
+            "kind": "HOURS",
+            "halfHours": 20
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_mehdi",
+            "kind": "HALF",
+            "halfHours": 8
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_hassan",
+            "kind": "HALF",
+            "halfHours": 8
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_mehdi",
+            "kind": "ABSENT",
+            "halfHours": 0
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_reza",
+            "kind": "HOURS",
+            "halfHours": 22
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_ali",
+            "kind": "HALF",
+            "halfHours": 8
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-27",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-27",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          }
+        ],
+        "categories": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_1",
+            "name": "مصالح ساختمانی"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_2",
+            "name": "حمل‌ونقل"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_3",
+            "name": "ابزار و تجهیزات"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_4",
+            "name": "غذا و پذیرایی"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_5",
+            "name": "متفرقه"
+          }
+        ],
+        "expenses": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_1",
+            "date": "2025-03-21",
+            "description": "خرید ۴۰ کیسه چسب کاشی و پودر بندکشی",
+            "categoryId": "cat_1",
+            "payerId": "shared",
+            "amount": "9800000",
+            "active": true,
+            "createdAt": 1795338895064,
+            "updatedAt": 1795338895064,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_2",
+            "date": "2025-03-22",
+            "description": "کرایه وانت حمل مصالح و نخاله",
+            "categoryId": "cat_2",
+            "payerId": "usr_reza",
+            "amount": "2400000",
+            "active": true,
+            "createdAt": 1795338895264,
+            "updatedAt": 1795338895264,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_3",
+            "date": "2025-03-24",
+            "description": "خرید صفحه فرز الماسه و تراز لیزری کمکی",
+            "categoryId": "cat_3",
+            "payerId": "shared",
+            "amount": "3650000",
+            "active": true,
+            "createdAt": 1795338895964,
+            "updatedAt": 1795338895964,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_4",
+            "date": "2025-03-26",
+            "description": "صبحانه و ناهار کارگاه (هفتگی)",
+            "categoryId": "cat_4",
+            "payerId": "usr_hassan",
+            "amount": "1950000",
+            "active": true,
+            "createdAt": 1795338897264,
+            "updatedAt": 1795338897264,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_inactive",
+            "date": "2025-03-26",
+            "description": "هزینه غیرفعال نباید حساب شود",
+            "categoryId": "cat_1",
+            "payerId": "shared",
+            "amount": "7777777",
+            "active": false,
+            "createdAt": 106,
+            "updatedAt": 106,
+            "voidedAt": null
+          }
+        ],
+        "receipts": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "rec_1",
+            "dateFrom": "2025-03-21",
+            "dateTo": "2025-03-24",
+            "amount": "45000000",
+            "description": "قسط اول علی‌الحساب کارفرما (جناب مهندس راد)",
+            "active": true,
+            "createdAt": 1795338894964,
+            "updatedAt": 1795338894964,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "rec_2",
+            "dateFrom": "2025-03-25",
+            "dateTo": "2025-03-27",
+            "amount": "38000000",
+            "description": "واریزی مرحله دوم بابت کاشی‌کاری و زیرسازی",
+            "active": true,
+            "createdAt": 1795338896964,
+            "updatedAt": 1795338896964,
+            "voidedAt": null
+          }
+        ],
+        "payouts": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "pay_1",
+            "date": "2025-03-24",
+            "userId": "usr_ali",
+            "amount": "4500000",
+            "description": "پرداخت علی‌الحساب هفتگی علی",
+            "active": true,
+            "createdAt": 1795338896464,
+            "updatedAt": 1795338896464,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "pay_2",
+            "date": "2025-03-25",
+            "userId": "usr_mehdi",
+            "amount": "3000000",
+            "description": "کارت‌به‌کارت دستمزد مهدی",
+            "active": true,
+            "createdAt": 1795338896664,
+            "updatedAt": 1795338896664,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "pay_err_mst",
+            "date": "2025-03-26",
+            "userId": "usr_reza",
+            "amount": "600000",
+            "description": "پرداختی اشتباه به اوستا",
+            "active": true,
+            "createdAt": 107,
+            "updatedAt": 107,
+            "voidedAt": null
+          }
+        ],
+        "transfers": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "trf_1",
+            "date": "2025-03-23",
+            "fromId": null,
+            "toId": "usr_hassan",
+            "amount": "8000000",
+            "description": "پیش‌برداشت اوستا حسن از صندوق کارگاه",
+            "kind": "advance",
+            "active": true,
+            "createdAt": 1795338896264,
+            "updatedAt": 1795338896264,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "trf_peer_1",
+            "date": "2025-03-25",
+            "fromId": "usr_reza",
+            "toId": "usr_hassan",
+            "amount": "1250000",
+            "description": "انتقال همتابه‌همتا",
+            "kind": "peer",
+            "active": true,
+            "createdAt": 101,
+            "updatedAt": 101,
+            "voidedAt": null
+          }
+        ],
+        "adjustments": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_1",
+            "date": "2025-03-25",
+            "userId": "usr_ali",
+            "kind": "bonus",
+            "amount": "500000",
+            "description": "پاداش دقت و سرعت در بندکشی",
+            "active": true,
+            "createdAt": 1795338896864,
+            "updatedAt": 1795338896864,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_2",
+            "date": "2025-03-23",
+            "userId": "usr_mehdi",
+            "kind": "assistance",
+            "amount": "700000",
+            "description": "مساعده نقدی بین‌هفته‌ای",
+            "active": true,
+            "createdAt": 1795338896364,
+            "updatedAt": 1795338896364,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_m_bonus",
+            "date": "2025-03-26",
+            "userId": "usr_reza",
+            "kind": "bonus",
+            "amount": "900000",
+            "description": "پاداش اوستا",
+            "active": true,
+            "createdAt": 102,
+            "updatedAt": 102,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_m_pen",
+            "date": "2025-03-26",
+            "userId": "usr_hassan",
+            "kind": "penalty",
+            "amount": "400000",
+            "description": "جریمه اوستا",
+            "active": true,
+            "createdAt": 103,
+            "updatedAt": 103,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_m_settle",
+            "date": "2025-03-27",
+            "userId": "usr_hassan",
+            "kind": "settle",
+            "amount": "500000",
+            "description": "تسویه نقدی به صندوق",
+            "active": true,
+            "createdAt": 104,
+            "updatedAt": 104,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_s_pen",
+            "date": "2025-03-26",
+            "userId": "usr_ali",
+            "kind": "penalty",
+            "amount": "150000",
+            "description": "جریمه تاخیر شاگرد",
+            "active": true,
+            "createdAt": 105,
+            "updatedAt": 105,
+            "voidedAt": null
+          }
+        ],
+        "auditLog": [
+          {
+            "id": "aud_init_prj_golden_1",
+            "projectId": "prj_golden_1",
+            "entity": "project",
+            "entityId": "prj_golden_1",
+            "action": "CREATE",
+            "beforeJson": null,
+            "afterJson": "{\"name\":\"پروژه گلدن جامع\"}",
+            "at": 1795338893464
+          }
+        ],
+        "attachments": []
+      },
+      "range": {
+        "from": "",
+        "to": ""
+      },
+      "todayIso": "2025-03-27",
+      "result": {
+        "range": {
+          "from": "",
+          "to": ""
+        },
+        "profitBasis": "commitment",
+        "totalReceipts": "83000000",
+        "sharedExpenses": "13450000",
+        "personalExpTotal": "4350000",
+        "totalExpensesAll": "17800000",
+        "totalWages": "12700000",
+        "unpaidWages": "4500000",
+        "totalCashPayouts": "7500000",
+        "staffAssistance": "700000",
+        "masterBonus": "900000",
+        "masterPenalty": "400000",
+        "profit": "56350000",
+        "unallocated": "0",
+        "totalWorkFinal": "14.8375",
+        "todayExpenses": "0",
+        "errors": [
+          "پرداختی به اوستا ثبت شده است (اوستا رضا کریمی) و محاسبه نشد"
+        ],
+        "masters": [
+          {
+            "userId": "usr_inactive_mst",
+            "fullDays": 0,
+            "halfDays": 0,
+            "absentDays": 0,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "0",
+            "workFactor": "3",
+            "workFinal": "0",
+            "percent": "0",
+            "share": "0",
+            "reimburse": "0",
+            "sharedPersonalExp": "0",
+            "given": "0",
+            "taken": "0",
+            "advance": "0",
+            "assistance": "0",
+            "bonus": "0",
+            "penalty": "0",
+            "settle": "0",
+            "finalBalance": "0"
+          },
+          {
+            "userId": "usr_reza",
+            "fullDays": 5,
+            "halfDays": 0,
+            "absentDays": 0,
+            "hourlyCount": 2,
+            "overtimeHours": "5",
+            "days": "7.78125",
+            "workFactor": "1.2",
+            "workFinal": "9.3375",
+            "percent": "62.9318",
+            "share": "35462047",
+            "reimburse": "2400000",
+            "sharedPersonalExp": "2737532",
+            "given": "1250000",
+            "taken": "0",
+            "advance": "0",
+            "assistance": "0",
+            "bonus": "900000",
+            "penalty": "0",
+            "settle": "0",
+            "finalBalance": "37274515"
+          },
+          {
+            "userId": "usr_hassan",
+            "fullDays": 5,
+            "halfDays": 1,
+            "absentDays": 0,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "5.5",
+            "workFactor": "1",
+            "workFinal": "5.5",
+            "percent": "37.0682",
+            "share": "20887953",
+            "reimburse": "1950000",
+            "sharedPersonalExp": "1612468",
+            "given": "0",
+            "taken": "1250000",
+            "advance": "8000000",
+            "assistance": "0",
+            "bonus": "0",
+            "penalty": "400000",
+            "settle": "500000",
+            "finalBalance": "12075485"
+          }
+        ],
+        "staff": [
+          {
+            "userId": "usr_ali",
+            "fullDays": 5,
+            "halfDays": 1,
+            "absentDays": 0,
+            "hourlyCount": 1,
+            "overtimeHours": "2",
+            "days": "6.8125",
+            "baseWage": "8550000",
+            "bonus": "500000",
+            "penalty": "150000",
+            "entitled": "8900000",
+            "paid": "4500000",
+            "assistance": "0",
+            "totalPaid": "4500000",
+            "debt": "4400000"
+          },
+          {
+            "userId": "usr_mehdi",
+            "fullDays": 4,
+            "halfDays": 1,
+            "absentDays": 1,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "4",
+            "baseWage": "3800000",
+            "bonus": "0",
+            "penalty": "0",
+            "entitled": "3800000",
+            "paid": "3000000",
+            "assistance": "700000",
+            "totalPaid": "3700000",
+            "debt": "100000"
+          }
+        ],
+        "negativeMasterIds": []
+      }
+    },
+    {
+      "id": "compute_partial_exact_boundary_range",
+      "aggregate": {
+        "project": {
+          "id": "prj_golden_1",
+          "name": "پروژه گلدن جامع",
+          "createdAt": 1795338898464,
+          "isSandbox": false,
+          "rangeFrom": "",
+          "rangeTo": "",
+          "theme": "system",
+          "overtimeFactor": "1.25",
+          "absentPenalty": "0.5",
+          "profitBasis": "cash",
+          "locked": false,
+          "enableAttachments": true
+        },
+        "users": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_reza",
+            "name": "اوستا رضا کریمی",
+            "role": "اوستا کاشی‌کار",
+            "type": "master",
+            "workFactor": "1.2",
+            "active": true,
+            "main": true,
+            "createdAt": 1795338893464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_hassan",
+            "name": "اوستا حسن محمدی",
+            "role": "اوستا بنا",
+            "type": "master",
+            "workFactor": "1",
+            "active": true,
+            "main": false,
+            "createdAt": 1795338894464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_ali",
+            "name": "علی رضایی",
+            "role": "شاگرد اول",
+            "type": "apprentice",
+            "workFactor": "1",
+            "active": true,
+            "main": false,
+            "createdAt": 1795338895464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_mehdi",
+            "name": "مهدی حسینی",
+            "role": "کارگر ساده",
+            "type": "apprentice",
+            "workFactor": "1",
+            "active": true,
+            "main": false,
+            "createdAt": 1795338896464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "usr_inactive_mst",
+            "name": "اوستا غیرفعال",
+            "role": "اوستا",
+            "type": "master",
+            "workFactor": "3",
+            "active": false,
+            "main": false,
+            "createdAt": 100,
+            "deletedAt": null
+          }
+        ],
+        "wages": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "wg_ali_1",
+            "userId": "usr_ali",
+            "rate": "1200000",
+            "effectiveDate": "2025-03-21"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "wg_ali_2",
+            "userId": "usr_ali",
+            "rate": "1350000",
+            "effectiveDate": "2025-03-25"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "wg_mehdi_1",
+            "userId": "usr_mehdi",
+            "rate": "950000",
+            "effectiveDate": "2025-03-21"
+          }
+        ],
+        "attendance": [
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-21",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_reza",
+            "kind": "HOURS",
+            "halfHours": 20
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_ali",
+            "kind": "HOURS",
+            "halfHours": 20
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-22",
+            "userId": "usr_mehdi",
+            "kind": "HALF",
+            "halfHours": 8
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_hassan",
+            "kind": "HALF",
+            "halfHours": 8
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-23",
+            "userId": "usr_mehdi",
+            "kind": "ABSENT",
+            "halfHours": 0
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-24",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_reza",
+            "kind": "HOURS",
+            "halfHours": 22
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-25",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_hassan",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_ali",
+            "kind": "HALF",
+            "halfHours": 8
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-26",
+            "userId": "usr_mehdi",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-27",
+            "userId": "usr_reza",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_golden_1",
+            "date": "2025-03-27",
+            "userId": "usr_ali",
+            "kind": "FULL",
+            "halfHours": 16
+          }
+        ],
+        "categories": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_1",
+            "name": "مصالح ساختمانی"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_2",
+            "name": "حمل‌ونقل"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_3",
+            "name": "ابزار و تجهیزات"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_4",
+            "name": "غذا و پذیرایی"
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "cat_5",
+            "name": "متفرقه"
+          }
+        ],
+        "expenses": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_1",
+            "date": "2025-03-21",
+            "description": "خرید ۴۰ کیسه چسب کاشی و پودر بندکشی",
+            "categoryId": "cat_1",
+            "payerId": "shared",
+            "amount": "9800000",
+            "active": true,
+            "createdAt": 1795338895064,
+            "updatedAt": 1795338895064,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_2",
+            "date": "2025-03-22",
+            "description": "کرایه وانت حمل مصالح و نخاله",
+            "categoryId": "cat_2",
+            "payerId": "usr_reza",
+            "amount": "2400000",
+            "active": true,
+            "createdAt": 1795338895264,
+            "updatedAt": 1795338895264,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_3",
+            "date": "2025-03-24",
+            "description": "خرید صفحه فرز الماسه و تراز لیزری کمکی",
+            "categoryId": "cat_3",
+            "payerId": "shared",
+            "amount": "3650000",
+            "active": true,
+            "createdAt": 1795338895964,
+            "updatedAt": 1795338895964,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_4",
+            "date": "2025-03-26",
+            "description": "صبحانه و ناهار کارگاه (هفتگی)",
+            "categoryId": "cat_4",
+            "payerId": "usr_hassan",
+            "amount": "1950000",
+            "active": true,
+            "createdAt": 1795338897264,
+            "updatedAt": 1795338897264,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "exp_inactive",
+            "date": "2025-03-26",
+            "description": "هزینه غیرفعال نباید حساب شود",
+            "categoryId": "cat_1",
+            "payerId": "shared",
+            "amount": "7777777",
+            "active": false,
+            "createdAt": 106,
+            "updatedAt": 106,
+            "voidedAt": null
+          }
+        ],
+        "receipts": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "rec_1",
+            "dateFrom": "2025-03-21",
+            "dateTo": "2025-03-24",
+            "amount": "45000000",
+            "description": "قسط اول علی‌الحساب کارفرما (جناب مهندس راد)",
+            "active": true,
+            "createdAt": 1795338894964,
+            "updatedAt": 1795338894964,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "rec_2",
+            "dateFrom": "2025-03-25",
+            "dateTo": "2025-03-27",
+            "amount": "38000000",
+            "description": "واریزی مرحله دوم بابت کاشی‌کاری و زیرسازی",
+            "active": true,
+            "createdAt": 1795338896964,
+            "updatedAt": 1795338896964,
+            "voidedAt": null
+          }
+        ],
+        "payouts": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "pay_1",
+            "date": "2025-03-24",
+            "userId": "usr_ali",
+            "amount": "4500000",
+            "description": "پرداخت علی‌الحساب هفتگی علی",
+            "active": true,
+            "createdAt": 1795338896464,
+            "updatedAt": 1795338896464,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "pay_2",
+            "date": "2025-03-25",
+            "userId": "usr_mehdi",
+            "amount": "3000000",
+            "description": "کارت‌به‌کارت دستمزد مهدی",
+            "active": true,
+            "createdAt": 1795338896664,
+            "updatedAt": 1795338896664,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "pay_err_mst",
+            "date": "2025-03-26",
+            "userId": "usr_reza",
+            "amount": "600000",
+            "description": "پرداختی اشتباه به اوستا",
+            "active": true,
+            "createdAt": 107,
+            "updatedAt": 107,
+            "voidedAt": null
+          }
+        ],
+        "transfers": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "trf_1",
+            "date": "2025-03-23",
+            "fromId": null,
+            "toId": "usr_hassan",
+            "amount": "8000000",
+            "description": "پیش‌برداشت اوستا حسن از صندوق کارگاه",
+            "kind": "advance",
+            "active": true,
+            "createdAt": 1795338896264,
+            "updatedAt": 1795338896264,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "trf_peer_1",
+            "date": "2025-03-25",
+            "fromId": "usr_reza",
+            "toId": "usr_hassan",
+            "amount": "1250000",
+            "description": "انتقال همتابه‌همتا",
+            "kind": "peer",
+            "active": true,
+            "createdAt": 101,
+            "updatedAt": 101,
+            "voidedAt": null
+          }
+        ],
+        "adjustments": [
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_1",
+            "date": "2025-03-25",
+            "userId": "usr_ali",
+            "kind": "bonus",
+            "amount": "500000",
+            "description": "پاداش دقت و سرعت در بندکشی",
+            "active": true,
+            "createdAt": 1795338896864,
+            "updatedAt": 1795338896864,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_2",
+            "date": "2025-03-23",
+            "userId": "usr_mehdi",
+            "kind": "assistance",
+            "amount": "700000",
+            "description": "مساعده نقدی بین‌هفته‌ای",
+            "active": true,
+            "createdAt": 1795338896364,
+            "updatedAt": 1795338896364,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_m_bonus",
+            "date": "2025-03-26",
+            "userId": "usr_reza",
+            "kind": "bonus",
+            "amount": "900000",
+            "description": "پاداش اوستا",
+            "active": true,
+            "createdAt": 102,
+            "updatedAt": 102,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_m_pen",
+            "date": "2025-03-26",
+            "userId": "usr_hassan",
+            "kind": "penalty",
+            "amount": "400000",
+            "description": "جریمه اوستا",
+            "active": true,
+            "createdAt": 103,
+            "updatedAt": 103,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_m_settle",
+            "date": "2025-03-27",
+            "userId": "usr_hassan",
+            "kind": "settle",
+            "amount": "500000",
+            "description": "تسویه نقدی به صندوق",
+            "active": true,
+            "createdAt": 104,
+            "updatedAt": 104,
+            "voidedAt": null
+          },
+          {
+            "projectId": "prj_golden_1",
+            "id": "adj_s_pen",
+            "date": "2025-03-26",
+            "userId": "usr_ali",
+            "kind": "penalty",
+            "amount": "150000",
+            "description": "جریمه تاخیر شاگرد",
+            "active": true,
+            "createdAt": 105,
+            "updatedAt": 105,
+            "voidedAt": null
+          }
+        ],
+        "auditLog": [
+          {
+            "id": "aud_init_prj_golden_1",
+            "projectId": "prj_golden_1",
+            "entity": "project",
+            "entityId": "prj_golden_1",
+            "action": "CREATE",
+            "beforeJson": null,
+            "afterJson": "{\"name\":\"پروژه گلدن جامع\"}",
+            "at": 1795338893464
+          }
+        ],
+        "attachments": []
+      },
+      "range": {
+        "from": "2025-03-23",
+        "to": "2025-03-26"
+      },
+      "todayIso": "2025-03-27",
+      "result": {
+        "range": {
+          "from": "2025-03-23",
+          "to": "2025-03-26"
+        },
+        "profitBasis": "cash",
+        "totalReceipts": "47833333",
+        "sharedExpenses": "3650000",
+        "personalExpTotal": "1950000",
+        "totalExpensesAll": "5600000",
+        "totalWages": "7150000",
+        "unpaidWages": "275000",
+        "totalCashPayouts": "7500000",
+        "staffAssistance": "700000",
+        "masterBonus": "900000",
+        "masterPenalty": "400000",
+        "profit": "35483333",
+        "unallocated": "0",
+        "totalWorkFinal": "8.8625",
+        "todayExpenses": "0",
+        "errors": [
+          "پرداختی به اوستا ثبت شده است (اوستا رضا کریمی) و محاسبه نشد"
+        ],
+        "masters": [
+          {
+            "userId": "usr_inactive_mst",
+            "fullDays": 0,
+            "halfDays": 0,
+            "absentDays": 0,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "0",
+            "workFactor": "3",
+            "workFinal": "0",
+            "percent": "0",
+            "share": "0",
+            "reimburse": "0",
+            "sharedPersonalExp": "0",
+            "given": "0",
+            "taken": "0",
+            "advance": "0",
+            "assistance": "0",
+            "bonus": "0",
+            "penalty": "0",
+            "settle": "0",
+            "finalBalance": "0"
+          },
+          {
+            "userId": "usr_reza",
+            "fullDays": 3,
+            "halfDays": 0,
+            "absentDays": 0,
+            "hourlyCount": 1,
+            "overtimeHours": "3",
+            "days": "4.46875",
+            "workFactor": "1.2",
+            "workFinal": "5.3625",
+            "percent": "60.5078",
+            "share": "21470169",
+            "reimburse": "0",
+            "sharedPersonalExp": "1179901",
+            "given": "1250000",
+            "taken": "0",
+            "advance": "0",
+            "assistance": "0",
+            "bonus": "900000",
+            "penalty": "0",
+            "settle": "0",
+            "finalBalance": "22440268"
+          },
+          {
+            "userId": "usr_hassan",
+            "fullDays": 3,
+            "halfDays": 1,
+            "absentDays": 0,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "3.5",
+            "workFactor": "1",
+            "workFinal": "3.5",
+            "percent": "39.4922",
+            "share": "14013164",
+            "reimburse": "1950000",
+            "sharedPersonalExp": "770099",
+            "given": "0",
+            "taken": "1250000",
+            "advance": "8000000",
+            "assistance": "0",
+            "bonus": "0",
+            "penalty": "400000",
+            "settle": "0",
+            "finalBalance": "5543065"
+          }
+        ],
+        "staff": [
+          {
+            "userId": "usr_ali",
+            "fullDays": 3,
+            "halfDays": 1,
+            "absentDays": 0,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "3.5",
+            "baseWage": "4425000",
+            "bonus": "500000",
+            "penalty": "150000",
+            "entitled": "4775000",
+            "paid": "4500000",
+            "assistance": "0",
+            "totalPaid": "4500000",
+            "debt": "275000"
+          },
+          {
+            "userId": "usr_mehdi",
+            "fullDays": 3,
+            "halfDays": 0,
+            "absentDays": 1,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "2.5",
+            "baseWage": "2375000",
+            "bonus": "0",
+            "penalty": "0",
+            "entitled": "2375000",
+            "paid": "3000000",
+            "assistance": "700000",
+            "totalPaid": "3700000",
+            "debt": "-1325000"
+          }
+        ],
+        "negativeMasterIds": []
+      }
+    },
+    {
+      "id": "compute_zero_master_work_absent_penalty",
+      "aggregate": {
+        "project": {
+          "id": "prj_zero_work",
+          "name": "پروژه کارکرد صفر",
+          "createdAt": 1795338898464,
+          "isSandbox": false,
+          "rangeFrom": "",
+          "rangeTo": "",
+          "theme": "system",
+          "overtimeFactor": "1",
+          "absentPenalty": "1",
+          "profitBasis": "cash",
+          "locked": false,
+          "enableAttachments": true
+        },
+        "users": [
+          {
+            "projectId": "prj_zero_work",
+            "id": "usr_main_master",
+            "name": "اوستای اصلی",
+            "role": "اوستا",
+            "type": "master",
+            "workFactor": "1",
+            "active": true,
+            "main": true,
+            "createdAt": 1795338898464,
+            "deletedAt": null
+          }
+        ],
+        "categories": [
+          {
+            "projectId": "prj_zero_work",
+            "id": "cat_1",
+            "name": "مصالح ساختمانی"
+          },
+          {
+            "projectId": "prj_zero_work",
+            "id": "cat_2",
+            "name": "حمل‌ونقل"
+          },
+          {
+            "projectId": "prj_zero_work",
+            "id": "cat_3",
+            "name": "ابزار و تجهیزات"
+          },
+          {
+            "projectId": "prj_zero_work",
+            "id": "cat_4",
+            "name": "غذا و پذیرایی"
+          },
+          {
+            "projectId": "prj_zero_work",
+            "id": "cat_5",
+            "name": "متفرقه"
+          }
+        ],
+        "wages": [],
+        "attendance": [
+          {
+            "projectId": "prj_zero_work",
+            "date": "2025-04-01",
+            "userId": "usr_main_master",
+            "kind": "HALF",
+            "halfHours": 8
+          },
+          {
+            "projectId": "prj_zero_work",
+            "date": "2025-04-02",
+            "userId": "usr_main_master",
+            "kind": "ABSENT",
+            "halfHours": 0
+          }
+        ],
+        "expenses": [],
+        "receipts": [
+          {
+            "projectId": "prj_zero_work",
+            "id": "r_zw",
+            "dateFrom": "2025-04-01",
+            "dateTo": "2025-04-02",
+            "amount": "5000000",
+            "description": "واریزی",
+            "active": true,
+            "createdAt": 1,
+            "updatedAt": 1,
+            "voidedAt": null
+          }
+        ],
+        "payouts": [],
+        "transfers": [],
+        "adjustments": [],
+        "auditLog": [
+          {
+            "id": "aud_init_prj_zero_work",
+            "projectId": "prj_zero_work",
+            "entity": "project",
+            "entityId": "prj_zero_work",
+            "action": "CREATE",
+            "beforeJson": null,
+            "afterJson": "{\"name\":\"پروژه کارکرد صفر\"}",
+            "at": 1795338898464
+          }
+        ],
+        "attachments": []
+      },
+      "range": {
+        "from": "",
+        "to": ""
+      },
+      "todayIso": "2025-04-02",
+      "result": {
+        "range": {
+          "from": "",
+          "to": ""
+        },
+        "profitBasis": "cash",
+        "totalReceipts": "5000000",
+        "sharedExpenses": "0",
+        "personalExpTotal": "0",
+        "totalExpensesAll": "0",
+        "totalWages": "0",
+        "unpaidWages": "0",
+        "totalCashPayouts": "0",
+        "staffAssistance": "0",
+        "masterBonus": "0",
+        "masterPenalty": "0",
+        "profit": "5000000",
+        "unallocated": "5000000",
+        "totalWorkFinal": "0",
+        "todayExpenses": "0",
+        "errors": [
+          "مجموع کارکرد اوستاهای فعال صفر است؛ سود قابل تقسیم توزیع نشد"
+        ],
+        "masters": [
+          {
+            "userId": "usr_main_master",
+            "fullDays": 0,
+            "halfDays": 1,
+            "absentDays": 1,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "-0.5",
+            "workFactor": "1",
+            "workFinal": "0",
+            "percent": "0",
+            "share": "0",
+            "reimburse": "0",
+            "sharedPersonalExp": "0",
+            "given": "0",
+            "taken": "0",
+            "advance": "0",
+            "assistance": "0",
+            "bonus": "0",
+            "penalty": "0",
+            "settle": "0",
+            "finalBalance": "0"
+          }
+        ],
+        "staff": [],
+        "negativeMasterIds": []
+      }
+    },
+    {
+      "id": "compute_max_money_cap_no_overflow",
+      "aggregate": {
+        "project": {
+          "id": "prj_max_cap",
+          "name": "پروژه سقف عددی",
+          "createdAt": 1795338898464,
+          "isSandbox": false,
+          "rangeFrom": "",
+          "rangeTo": "",
+          "theme": "system",
+          "overtimeFactor": "1",
+          "absentPenalty": "0.5",
+          "profitBasis": "cash",
+          "locked": false,
+          "enableAttachments": true
+        },
+        "users": [
+          {
+            "projectId": "prj_max_cap",
+            "id": "usr_main_master",
+            "name": "اوستای اصلی",
+            "role": "اوستا",
+            "type": "master",
+            "workFactor": "1",
+            "active": true,
+            "main": true,
+            "createdAt": 1795338898464,
+            "deletedAt": null
+          },
+          {
+            "projectId": "prj_max_cap",
+            "id": "usr_m2",
+            "name": "اوستا دوم",
+            "role": "اوستا",
+            "type": "master",
+            "workFactor": "2",
+            "active": true,
+            "main": false,
+            "createdAt": 2,
+            "deletedAt": null
+          }
+        ],
+        "categories": [
+          {
+            "projectId": "prj_max_cap",
+            "id": "cat_1",
+            "name": "مصالح ساختمانی"
+          },
+          {
+            "projectId": "prj_max_cap",
+            "id": "cat_2",
+            "name": "حمل‌ونقل"
+          },
+          {
+            "projectId": "prj_max_cap",
+            "id": "cat_3",
+            "name": "ابزار و تجهیزات"
+          },
+          {
+            "projectId": "prj_max_cap",
+            "id": "cat_4",
+            "name": "غذا و پذیرایی"
+          },
+          {
+            "projectId": "prj_max_cap",
+            "id": "cat_5",
+            "name": "متفرقه"
+          }
+        ],
+        "wages": [],
+        "attendance": [
+          {
+            "projectId": "prj_max_cap",
+            "date": "2025-04-01",
+            "userId": "usr_main_master",
+            "kind": "FULL",
+            "halfHours": 16
+          },
+          {
+            "projectId": "prj_max_cap",
+            "date": "2025-04-01",
+            "userId": "usr_m2",
+            "kind": "FULL",
+            "halfHours": 16
+          }
+        ],
+        "expenses": [],
+        "receipts": [
+          {
+            "projectId": "prj_max_cap",
+            "id": "r_max",
+            "dateFrom": "2025-04-01",
+            "dateTo": "2025-04-01",
+            "amount": "999999999999",
+            "description": "سقف مجاز واریزی",
+            "active": true,
+            "createdAt": 1,
+            "updatedAt": 1,
+            "voidedAt": null
+          }
+        ],
+        "payouts": [],
+        "transfers": [],
+        "adjustments": [],
+        "auditLog": [
+          {
+            "id": "aud_init_prj_max_cap",
+            "projectId": "prj_max_cap",
+            "entity": "project",
+            "entityId": "prj_max_cap",
+            "action": "CREATE",
+            "beforeJson": null,
+            "afterJson": "{\"name\":\"پروژه سقف عددی\"}",
+            "at": 1795338898464
+          }
+        ],
+        "attachments": []
+      },
+      "range": {
+        "from": "",
+        "to": ""
+      },
+      "todayIso": "2025-04-01",
+      "result": {
+        "range": {
+          "from": "",
+          "to": ""
+        },
+        "profitBasis": "cash",
+        "totalReceipts": "999999999999",
+        "sharedExpenses": "0",
+        "personalExpTotal": "0",
+        "totalExpensesAll": "0",
+        "totalWages": "0",
+        "unpaidWages": "0",
+        "totalCashPayouts": "0",
+        "staffAssistance": "0",
+        "masterBonus": "0",
+        "masterPenalty": "0",
+        "profit": "999999999999",
+        "unallocated": "0",
+        "totalWorkFinal": "3",
+        "todayExpenses": "0",
+        "errors": [],
+        "masters": [
+          {
+            "userId": "usr_m2",
+            "fullDays": 1,
+            "halfDays": 0,
+            "absentDays": 0,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "1",
+            "workFactor": "2",
+            "workFinal": "2",
+            "percent": "66.6667",
+            "share": "666666666666",
+            "reimburse": "0",
+            "sharedPersonalExp": "0",
+            "given": "0",
+            "taken": "0",
+            "advance": "0",
+            "assistance": "0",
+            "bonus": "0",
+            "penalty": "0",
+            "settle": "0",
+            "finalBalance": "666666666666"
+          },
+          {
+            "userId": "usr_main_master",
+            "fullDays": 1,
+            "halfDays": 0,
+            "absentDays": 0,
+            "hourlyCount": 0,
+            "overtimeHours": "0",
+            "days": "1",
+            "workFactor": "1",
+            "workFinal": "1",
+            "percent": "33.3333",
+            "share": "333333333333",
+            "reimburse": "0",
+            "sharedPersonalExp": "0",
+            "given": "0",
+            "taken": "0",
+            "advance": "0",
+            "assistance": "0",
+            "bonus": "0",
+            "penalty": "0",
+            "settle": "0",
+            "finalBalance": "333333333333"
+          }
+        ],
+        "staff": [],
+        "negativeMasterIds": []
+      }
+    }
+  ],
+  "sanityCheckSampleBase": {
+    "totalChecks": 10,
+    "warnCount": 0,
+    "errorCount": 1,
+    "rules": [
+      {
+        "number": 1,
+        "id": "active_master",
+        "severity": "ok",
+        "message": "سالم است"
+      },
+      {
+        "number": 2,
+        "id": "staff_wage_exists",
+        "severity": "ok",
+        "message": "سالم است"
+      },
+      {
+        "number": 3,
+        "id": "valid_attendance",
+        "severity": "ok",
+        "message": "سالم است"
+      },
+      {
+        "number": 4,
+        "id": "inactive_user_att",
+        "severity": "ok",
+        "message": "سالم است"
+      },
+      {
+        "number": 5,
+        "id": "orphan_records",
+        "severity": "ok",
+        "message": "سالم است"
+      },
+      {
+        "number": 6,
+        "id": "uncategorized_expenses",
+        "severity": "ok",
+        "message": "سالم است"
+      },
+      {
+        "number": 7,
+        "id": "valid_tx_amounts_dates",
+        "severity": "ok",
+        "message": "سالم است"
+      },
+      {
+        "number": 8,
+        "id": "staff_overpayment",
+        "severity": "ok",
+        "message": "سالم است"
+      },
+      {
+        "number": 9,
+        "id": "no_master_payout",
+        "severity": "error",
+        "message": "۱ پرداختی به نام اوستا ثبت شده و محاسبه نشد."
+      },
+      {
+        "number": 10,
+        "id": "negative_master_balance",
+        "severity": "ok",
+        "message": "سالم است"
+      }
+    ]
+  },
+  "legacyMigrationCase": {
+    "input": {
+      "projects": [
+        {
+          "id": "legacy_1",
+          "name": "__sandbox__پروژه قدیمی",
+          "overtimeFactor": 1.333,
+          "absentPenalty": 0.25,
+          "users": [
+            {
+              "id": "u1",
+              "name": "اوستا قدیم",
+              "type": "master",
+              "active": 1
+            }
+          ],
+          "attendance": [
+            {
+              "date": "1403/12/30",
+              "userId": "u1",
+              "valueJson": "{\"hours\":9.5}"
+            },
+            {
+              "date": "1403/12/29",
+              "userId": "u1",
+              "value": 1
+            }
+          ],
+          "expenses": [
+            {
+              "id": "e1",
+              "date": "1403/12/30",
+              "amount": 125000.6,
+              "description": "چسب",
+              "active": 1
+            }
+          ]
+        }
+      ]
+    },
+    "valid": true,
+    "project": {
+      "id": "legacy_1",
+      "name": "پروژه قدیمی",
+      "createdAt": 1795338898468,
+      "isSandbox": true,
+      "rangeFrom": "",
+      "rangeTo": "",
+      "theme": "system",
+      "overtimeFactor": "1.333",
+      "absentPenalty": "0.25",
+      "profitBasis": "cash",
+      "locked": false,
+      "enableAttachments": true
+    },
+    "attendance": [
+      {
+        "projectId": "legacy_1",
+        "date": "2025-03-20",
+        "userId": "u1",
+        "kind": "HOURS",
+        "halfHours": 19
+      },
+      {
+        "projectId": "legacy_1",
+        "date": "2025-03-19",
+        "userId": "u1",
+        "kind": "FULL",
+        "halfHours": 16
+      }
+    ],
+    "expenses": [
+      {
+        "projectId": "legacy_1",
+        "id": "e1",
+        "date": "2025-03-20",
+        "description": "چسب",
+        "categoryId": null,
+        "payerId": "shared",
+        "amount": "125001",
+        "active": true,
+        "createdAt": 1795338898468,
+        "updatedAt": 1795338898468,
+        "voidedAt": null
+      }
+    ]
+  }
+}
