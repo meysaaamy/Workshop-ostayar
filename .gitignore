@@ -1,8 +1,19 @@
+# Gradle / build outputs
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+*.iml
+.idea/
+
+# Python / web leftovers
 node_modules/
 __pycache__/
 *.pyc
-.gradle/
-local.properties
-**/build/
+.env
+
+# Signing: keep the project's debug keystore, ignore any other keystore
 *.jks
 *.keystore
+!debug.keystore
